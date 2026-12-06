@@ -6,28 +6,16 @@ import { motion, AnimatePresence } from "framer-motion";
 import { Smartphone, Bell, MapPin, ShoppingBag, GraduationCap, ArrowUpRight } from "lucide-react";
 
 const MOBILE_PREVIEWS = [
-  {
-    id: "enterprise",
-    label: "Business & Tracking",
-    title: "Real-Time Operations Mobile",
-    badge: "Flutter • Firebase",
-    accent: "#00C8FF",
-    icon: <MapPin className="w-4 h-4 text-[#00C8FF]" />,
-    cards: [
-      { title: "Live Fleet Telemetry", status: "Active • 14 Routes" },
-      { title: "Instant Push Alerts", status: "Real-Time Sync" },
-      { title: "Offline Checklists", status: "Auto-Sync Enabled" },
-    ],
-  },
+
   {
     id: "commerce",
     label: "E-Commerce App",
     title: "Next-Gen Mobile Storefront",
     badge: "React Native • Node.js",
-    accent: "#A855F7",
-    icon: <ShoppingBag className="w-4 h-4 text-[#A855F7]" />,
+    accent: "#A1A1AA",
+    icon: <ShoppingBag className="w-4 h-4 text-[#A1A1AA]" />,
     cards: [
-      { title: "1-Tap Express Checkout", status: "Apple / Google Pay" },
+      { title: "1-Tap Express Checkout", status: "Google Pay & UPI" },
       { title: "AI Style Discovery", status: "Personalized Feed" },
       { title: "Live Order Tracking", status: "Push Notifications" },
     ],
@@ -36,9 +24,9 @@ const MOBILE_PREVIEWS = [
     id: "education",
     label: "Education App",
     title: "Interactive Learning Companion",
-    badge: "Kotlin • Swift • AI",
-    accent: "#146EFF",
-    icon: <GraduationCap className="w-4 h-4 text-[#146EFF]" />,
+    badge: "Kotlin • Jetpack • AI",
+    accent: "#FFFFFF",
+    icon: <GraduationCap className="w-4 h-4 text-[#FFFFFF]" />,
     cards: [
       { title: "Adaptive Course Modules", status: "Offline Download" },
       { title: "AI Study Assistant", status: "Instant Q&A" },
@@ -54,16 +42,25 @@ export function MobileShowcaseSection() {
     <section className="relative py-24 sm:py-32 bg-[#050505] overflow-hidden">
       <div className="relative z-10 mx-auto max-w-7xl px-5 sm:px-8 lg:px-10">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
-          {/* Left: Interactive Smartphone Mockup */}
+          {/* Left: Interactive Android Flagship Phone Mockup */}
           <div className="lg:col-span-5 flex justify-center">
-            <div className="relative w-[290px] sm:w-[310px] rounded-[42px] p-3 bg-gradient-to-b from-[#2A3244] via-[#171B25] to-[#080D1B] shadow-[0_30px_80px_-15px_rgba(20,110,255,0.38)] border border-white/15">
-              {/* Phone Notch */}
-              <div className="mx-auto w-24 h-5 rounded-full bg-[#050505] mb-2 flex items-center justify-center">
-                <span className="w-2 h-2 rounded-full bg-[#146EFF]/70" />
-              </div>
+            <div className="relative w-[285px] sm:w-[305px] rounded-[32px] p-2.5 bg-gradient-to-b from-[#27272A] via-[#141417] to-[#09090B] shadow-[0_30px_80px_-15px_rgba(255,255,255,0.16)] border border-white/20">
+              {/* Android Side Hardware Buttons (Volume + Power) */}
+              <div
+                aria-hidden="true"
+                className="absolute -right-[4px] top-24 w-[3px] h-14 rounded-r bg-zinc-500/70"
+              />
+              <div
+                aria-hidden="true"
+                className="absolute -right-[4px] top-42 w-[3px] h-9 rounded-r bg-zinc-400/80"
+              />
 
-              {/* Screen */}
-              <div className="rounded-[32px] bg-[#080D1B] border border-white/10 p-5 min-h-[430px] flex flex-col justify-between overflow-hidden relative">
+              {/* Android Edge-to-Edge Screen */}
+              <div className="rounded-[24px] bg-[#0B0B0D] border border-white/10 p-5 min-h-[450px] flex flex-col justify-between overflow-hidden relative">
+                {/* Centered Android Punch-Hole Camera */}
+                <div className="mx-auto w-3 h-3 rounded-full bg-[#050505] border border-white/25 mb-3 flex items-center justify-center">
+                  <span className="w-1 h-1 rounded-full bg-zinc-400/70" />
+                </div>
                 <div
                   aria-hidden="true"
                   className="pointer-events-none absolute -top-16 -right-16 w-44 h-44 rounded-full opacity-30 blur-2xl"
@@ -80,15 +77,15 @@ export function MobileShowcaseSection() {
                     className="relative z-10"
                   >
                     <div className="flex items-center justify-between mb-5">
-                      <span className="text-[10px] font-mono uppercase tracking-wider px-2.5 py-1 rounded-full bg-white/5 border border-white/10 text-[#DCE3ED]">
+                      <span className="text-[10px] font-mono uppercase tracking-wider px-2.5 py-1 rounded-full bg-white/5 border border-white/10 text-[#E4E4E7]">
                         {activeTab.badge}
                       </span>
-                      <Bell className="w-4 h-4 text-[#00C8FF]" />
+                      <Bell className="w-4 h-4 text-[#FFFFFF]" />
                     </div>
 
                     <div className="flex items-center gap-2.5 mb-2">
                       {activeTab.icon}
-                      <span className="text-xs font-mono text-[#AAB3C5]">
+                      <span className="text-xs font-mono text-[#A1A1AA]">
                         {activeTab.label}
                       </span>
                     </div>
@@ -105,7 +102,7 @@ export function MobileShowcaseSection() {
                           <p className="text-xs font-semibold text-white">
                             {c.title}
                           </p>
-                          <p className="text-[11px] font-mono text-[#00C8FF] mt-1">
+                          <p className="text-[11px] font-mono text-[#FFFFFF] mt-1">
                             {c.status}
                           </p>
                         </div>
@@ -114,9 +111,13 @@ export function MobileShowcaseSection() {
                   </motion.div>
                 </AnimatePresence>
 
-                <div className="relative z-10 pt-4 border-t border-white/10 flex items-center justify-between text-[10px] font-mono text-[#AAB3C5]">
-                  <span>iOS &amp; Android Ready</span>
-                  <span className="text-[#00C8FF]">60 FPS Native UI</span>
+                <div className="relative z-10 pt-4 border-t border-white/10 flex flex-col gap-3">
+                  <div className="flex items-center justify-between text-[10px] font-mono text-[#A1A1AA]">
+                    <span>Android Native Ready</span>
+                    <span className="text-[#FFFFFF]">120 Hz Fluid UI</span>
+                  </div>
+                  {/* Android Gesture Navigation Pill */}
+                  <div className="mx-auto w-20 h-1 rounded-full bg-white/30" />
                 </div>
               </div>
             </div>
@@ -124,18 +125,18 @@ export function MobileShowcaseSection() {
 
           {/* Right: Copy + Interactive Mode Switcher */}
           <div className="lg:col-span-7">
-            <span className="inline-flex items-center gap-2 text-xs font-mono uppercase tracking-[0.24em] text-[#00C8FF] mb-3">
+            <span className="inline-flex items-center gap-2 text-xs font-mono uppercase tracking-[0.24em] text-[#FFFFFF] mb-3">
               <Smartphone className="w-4 h-4" />
               Mobile App Development
             </span>
             <h2 className="font-[family-name:var(--font-space)] text-3xl sm:text-5xl font-bold tracking-tight text-white">
-              Android, iOS &amp;{" "}
-              <span className="text-gradient-vm">Cross-Platform Apps.</span>
+              Android &amp;{" "}
+              <span className="text-gradient-MV">Cross-Platform Apps.</span>
             </h2>
-            <p className="mt-4 text-base text-[#AAB3C5] leading-relaxed max-w-2xl">
+            <p className="mt-4 text-base text-[#A1A1AA] leading-relaxed max-w-2xl">
               From business mobility and real-time tracking to e-commerce and
-              education apps, we craft fluid mobile experiences powered by
-              Flutter, React Native, Kotlin, Swift, and Firebase.
+              education apps, we craft fluid Android mobile experiences powered by
+              Flutter, React Native, Kotlin, Jetpack Compose, and Firebase.
             </p>
 
             <div className="mt-7 flex flex-wrap gap-2.5">
@@ -146,11 +147,10 @@ export function MobileShowcaseSection() {
                     key={tab.id}
                     type="button"
                     onClick={() => setActiveTab(tab)}
-                    className={`rounded-xl px-4 py-2.5 text-xs font-mono tracking-wider transition-all ${
-                      selected
-                        ? "bg-gradient-to-r from-[#146EFF] to-[#7928CA] text-white shadow-[0_0_20px_-4px_rgba(20,110,255,0.55)]"
-                        : "glass-panel text-[#AAB3C5] hover:text-white border border-white/10"
-                    }`}
+                    className={`rounded-xl px-4 py-2.5 text-xs font-mono tracking-wider transition-all ${selected
+                      ? "bg-gradient-to-r from-white to-zinc-300 text-black shadow-[0_0_20px_-4px_rgba(255,255,255,0.55)]"
+                      : "glass-panel text-[#A1A1AA] hover:text-white border border-white/10"
+                      }`}
                   >
                     {tab.label}
                   </button>
@@ -164,7 +164,7 @@ export function MobileShowcaseSection() {
                 className="inline-flex items-center gap-2 rounded-xl bg-white/[0.06] hover:bg-white/[0.12] border border-white/15 px-6 py-3 text-sm font-semibold text-white transition-colors"
               >
                 Explore Mobile Development
-                <ArrowUpRight className="w-4 h-4 text-[#00C8FF]" />
+                <ArrowUpRight className="w-4 h-4 text-[#FFFFFF]" />
               </Link>
             </div>
           </div>

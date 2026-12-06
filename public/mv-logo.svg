@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 440" fill="none">
+  <defs>
+    <linearGradient id="gold-main" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFF2A6" />
+      <stop offset="28%" stop-color="#F5C038" />
+      <stop offset="52%" stop-color="#FFF099" />
+      <stop offset="76%" stop-color="#C98A12" />
+      <stop offset="100%" stop-color="#FFE169" />
+    </linearGradient>
+    <linearGradient id="gold-vert" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFF5BA" />
+      <stop offset="45%" stop-color="#F2B729" />
+      <stop offset="85%" stop-color="#A86D05" />
+      <stop offset="100%" stop-color="#F7CA44" />
+    </linearGradient>
+    <filter id="gold-outline" x="-5%" y="-5%" width="110%" height="110%">
+      <feDropShadow dx="0" dy="2" stdDeviation="2.5" flood-color="#000000" flood-opacity="0.75" />
+    </filter>
+  </defs>
+
+  <!-- Top Left Wing Crest -->
+  <path
+    d="M294 58 C275 26 244 12 208 16 C236 22 252 38 255 56 C224 38 175 40 132 62 C158 56 176 58 188 68 C135 66 78 96 34 142 C84 108 134 94 176 98 C158 104 146 112 136 122 C172 106 208 106 234 118 L244 140 L264 126 L256 112 C278 102 294 82 294 58 Z"
+    fill="url(#gold-main)"
+    stroke="#2B1800"
+    stroke-width="2.5"
+    stroke-linejoin="round"
+    filter="url(#gold-outline)"
+  />
+
+  <!-- Top Right Wing Crest (Mirrored) -->
+  <path
+    d="M306 58 C325 26 356 12 392 16 C364 22 348 38 345 56 C376 38 425 40 468 62 C442 56 424 58 412 68 C465 66 522 96 566 142 C516 108 466 94 424 98 C442 104 454 112 464 122 C428 106 392 106 366 118 L356 140 L336 126 L344 112 C322 102 306 82 306 58 Z"
+    fill="url(#gold-main)"
+    stroke="#2B1800"
+    stroke-width="2.5"
+    stroke-linejoin="round"
+    filter="url(#gold-outline)"
+  />
+
+  <!-- Bold Serif MV Lettermark -->
+  <g filter="url(#gold-outline)">
+    <text
+      x="300"
+      y="246"
+      text-anchor="middle"
+      font-family="Georgia, 'Times New Roman', serif"
+      font-size="136"
+      font-weight="700"
+      letter-spacing="4"
+      fill="url(#gold-vert)"
+      stroke="#2B1800"
+      stroke-width="2.8"
+    >
+      MV
+    </text>
+  </g>
+
+  <!-- BUILD BETTER SYSTEMS -->
+  <g filter="url(#gold-outline)">
+    <text
+      x="300"
+      y="296"
+      text-anchor="middle"
+      font-family="Arial, Helvetica, sans-serif"
+      font-size="27"
+      font-weight="800"
+      letter-spacing="7.5"
+      fill="url(#gold-main)"
+      stroke="#2B1800"
+      stroke-width="1.4"
+    >
+      BUILD BETTER SYSTEMS
+    </text>
+  </g>
+
+  <!-- Bottom Crossed Geometric Blades -->
+  <g filter="url(#gold-outline)" stroke="#2B1800" stroke-width="2.2" stroke-linejoin="round">
+    <path
+      d="M142 326 C210 326 276 346 332 394 L350 424 L378 396 L456 428 L412 372 C356 336 266 322 142 326 Z"
+      fill="url(#gold-main)"
+    />
+    <path
+      d="M458 326 C390 326 324 346 268 394 L250 424 L222 396 L144 428 L188 372 C244 336 334 322 458 326 Z"
+      fill="url(#gold-main)"
+    />
+    <path
+      d="M210 314 C268 322 322 338 370 364 C324 332 272 314 210 314 Z"
+      fill="url(#gold-vert)"
+    />
+    <path
+      d="M390 314 C332 322 278 338 230 364 C276 332 328 314 390 314 Z"
+      fill="url(#gold-vert)"
+    />
+  </g>
+</svg>

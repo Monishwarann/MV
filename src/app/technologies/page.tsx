@@ -6,7 +6,7 @@ import { CTASection } from "@/components/CTASection";
 export const metadata: Metadata = {
   title: "Technology Ecosystem",
   description:
-    "Explore VM Technologies' full-stack development ecosystem across Frontend, Backend, Mobile, AI & ML, Database, Cloud & DevOps, and Automated Testing.",
+    "Explore MV Technologies' full-stack development ecosystem across Frontend, Backend, Mobile, AI & ML, Database, Cloud & DevOps, and Automated Testing.",
 };
 
 export default function TechnologiesPage() {

@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useEffect, useState } from "react";
+import React, { useState } from "react";
 import { useSearchParams } from "next/navigation";
 import { motion } from "framer-motion";
 import {
@@ -18,24 +18,20 @@ import { LinkedInIcon, InstagramIcon } from "./SocialIcons";
 const SERVICE_OPTIONS = [
   "Software Development",
   "Website Development",
-  "Web Application Development",
   "Mobile App Development",
   "AI Development",
-  "Java Development",
   "Database Development",
   ".NET Development",
   "Microsoft BI Development",
-  "Salesforce Development",
-  "Quality Automation",
   "Cloud & DevOps",
   "Other",
 ];
 
 const BUDGET_OPTIONS = [
-  "Under $5,000",
-  "$5,000 – $15,000",
-  "$15,000 – $50,000",
-  "$50,000+",
+  "Under ₹5,000",
+  "₹5,000 – ₹15,000",
+  "₹15,000 – ₹50,000",
+  "₹50,000+",
   "To Be Discussed",
 ];
 
@@ -49,6 +45,11 @@ const TIMELINE_OPTIONS = [
 export function ContactSection() {
   const searchParams = useSearchParams();
   const initialService = searchParams.get("service");
+  const matchedService = initialService
+    ? SERVICE_OPTIONS.find((opt) =>
+      initialService.toLowerCase().includes(opt.toLowerCase())
+    ) ?? SERVICE_OPTIONS[0]
+    : SERVICE_OPTIONS[0];
 
   const [form, setForm] = useState({
     fullName: "",
@@ -56,23 +57,12 @@ export function ContactSection() {
     phone: "",
     company: "",
     country: "",
-    service: SERVICE_OPTIONS[0],
+    service: matchedService,
     budget: BUDGET_OPTIONS[1],
     timeline: TIMELINE_OPTIONS[1],
     description: "",
     website: "", // Honeypot
   });
-
-  useEffect(() => {
-    if (initialService) {
-      const match = SERVICE_OPTIONS.find((opt) =>
-        initialService.toLowerCase().includes(opt.toLowerCase())
-      );
-      if (match) {
-        setForm((prev) => ({ ...prev, service: match }));
-      }
-    }
-  }, [initialService]);
 
   const [errors, setErrors] = useState<Record<string, string>>({});
   const [submitting, setSubmitting] = useState(false);
@@ -155,17 +145,17 @@ export function ContactSection() {
   };
 
   const inputClasses =
-    "w-full rounded-xl bg-[#080D1B]/90 border border-white/12 px-4 py-3 text-sm text-white placeholder:text-[#AAB3C5]/50 focus:outline-none focus:border-[#00C8FF]/70 focus:ring-1 focus:ring-[#00C8FF]/40 transition-colors";
+    "w-full rounded-xl bg-[#0B0B0D]/90 border border-white/12 px-4 py-3 text-sm text-white placeholder:text-[#A1A1AA]/50 focus:outline-none focus:border-[#FFFFFF]/70 focus:ring-1 focus:ring-[#FFFFFF]/40 transition-colors";
 
   return (
     <section className="relative py-20 sm:py-24 bg-[#050505] overflow-hidden">
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute -top-24 right-1/4 w-[520px] h-[520px] rounded-full bg-[#146EFF]/12 blur-[160px]"
+        className="pointer-events-none absolute -top-24 right-1/4 w-[520px] h-[520px] rounded-full bg-[#FFFFFF]/12 blur-[160px]"
       />
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute bottom-0 left-0 w-[460px] h-[460px] rounded-full bg-[#7928CA]/14 blur-[150px]"
+        className="pointer-events-none absolute bottom-0 left-0 w-[460px] h-[460px] rounded-full bg-[#D4D4D8]/14 blur-[150px]"
       />
 
       <div className="relative z-10 mx-auto max-w-7xl px-5 sm:px-8 lg:px-10">
@@ -179,9 +169,9 @@ export function ContactSection() {
           >
             <div className="glass-panel rounded-3xl p-6 sm:p-8 border border-white/12 relative overflow-hidden">
               <div className="flex items-center justify-between mb-5">
-                <span className="inline-flex items-center gap-2 text-xs font-mono uppercase tracking-widest text-[#00C8FF]">
+                <span className="inline-flex items-center gap-2 text-xs font-mono uppercase tracking-widest text-[#FFFFFF]">
                   <Sparkles className="w-3.5 h-3.5" />
-                  VM Technologies Desk
+                  MV Technologies Desk
                 </span>
                 <span className="inline-flex items-center gap-1.5 text-[11px] font-mono text-emerald-400">
                   <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" />
@@ -196,9 +186,9 @@ export function ContactSection() {
               >
                 <defs>
                   <linearGradient id="contact-wave" x1="0" y1="0" x2="360" y2="0" gradientUnits="userSpaceOnUse">
-                    <stop offset="0%" stopColor="#146EFF" stopOpacity="0.2" />
-                    <stop offset="50%" stopColor="#00C8FF" stopOpacity="0.95" />
-                    <stop offset="100%" stopColor="#A855F7" stopOpacity="0.25" />
+                    <stop offset="0%" stopColor="#FFFFFF" stopOpacity="0.2" />
+                    <stop offset="50%" stopColor="#FFFFFF" stopOpacity="0.95" />
+                    <stop offset="100%" stopColor="#A1A1AA" stopOpacity="0.25" />
                   </linearGradient>
                 </defs>
                 <path
@@ -210,36 +200,36 @@ export function ContactSection() {
                 <path
                   d="M10 55 Q 90 95, 180 55 T 350 55"
                   fill="none"
-                  stroke="#7928CA"
+                  stroke="#D4D4D8"
                   strokeOpacity="0.4"
                   strokeWidth="1.2"
                   strokeDasharray="4 4"
                 />
-                <circle cx="90" cy="35" r="4" fill="#00C8FF" />
-                <circle cx="180" cy="55" r="6" fill="#146EFF" />
-                <circle cx="270" cy="75" r="4" fill="#A855F7" />
+                <circle cx="90" cy="35" r="4" fill="#FFFFFF" />
+                <circle cx="180" cy="55" r="6" fill="#FFFFFF" />
+                <circle cx="270" cy="75" r="4" fill="#A1A1AA" />
               </svg>
 
               {/* Contact Information Placeholders (No invented details) */}
               <div className="space-y-4 text-sm">
-                <div className="flex items-start gap-3 text-[#DCE3ED]">
-                  <Mail className="w-4 h-4 text-[#00C8FF] shrink-0 mt-0.5" />
+                <div className="flex items-start gap-3 text-[#E4E4E7]">
+                  <Mail className="w-4 h-4 text-[#FFFFFF] shrink-0 mt-0.5" />
                   <div>
-                    <p className="text-xs font-mono text-[#AAB3C5]">Business Email</p>
-                    <p>contact@vmtechnologies.example</p>
+                    <p className="text-xs font-mono text-[#A1A1AA]">Business Email</p>
+                    <p>contact@MVtechnologies.example</p>
                   </div>
                 </div>
-                <div className="flex items-start gap-3 text-[#DCE3ED]">
-                  <Phone className="w-4 h-4 text-[#A855F7] shrink-0 mt-0.5" />
+                <div className="flex items-start gap-3 text-[#E4E4E7]">
+                  <Phone className="w-4 h-4 text-[#A1A1AA] shrink-0 mt-0.5" />
                   <div>
-                    <p className="text-xs font-mono text-[#AAB3C5]">Phone</p>
+                    <p className="text-xs font-mono text-[#A1A1AA]">Phone</p>
                     <p>Available upon enquiry confirmation</p>
                   </div>
                 </div>
-                <div className="flex items-start gap-3 text-[#DCE3ED]">
-                  <MapPin className="w-4 h-4 text-[#146EFF] shrink-0 mt-0.5" />
+                <div className="flex items-start gap-3 text-[#E4E4E7]">
+                  <MapPin className="w-4 h-4 text-[#FFFFFF] shrink-0 mt-0.5" />
                   <div>
-                    <p className="text-xs font-mono text-[#AAB3C5]">Global Delivery</p>
+                    <p className="text-xs font-mono text-[#A1A1AA]">Global Delivery</p>
                     <p>Serving startups &amp; enterprises worldwide</p>
                   </div>
                 </div>
@@ -250,18 +240,18 @@ export function ContactSection() {
                   href="https://www.linkedin.com"
                   target="_blank"
                   rel="noreferrer"
-                  className="inline-flex items-center gap-2 rounded-xl bg-white/[0.04] hover:bg-white/[0.1] border border-white/10 px-4 py-2 text-xs font-mono text-[#DCE3ED]"
+                  className="inline-flex items-center gap-2 rounded-xl bg-white/[0.04] hover:bg-white/[0.1] border border-white/10 px-4 py-2 text-xs font-mono text-[#E4E4E7]"
                 >
-                  <LinkedInIcon className="w-3.5 h-3.5 text-[#146EFF]" />
+                  <LinkedInIcon className="w-3.5 h-3.5 text-[#FFFFFF]" />
                   LinkedIn
                 </a>
                 <a
                   href="https://www.instagram.com"
                   target="_blank"
                   rel="noreferrer"
-                  className="inline-flex items-center gap-2 rounded-xl bg-white/[0.04] hover:bg-white/[0.1] border border-white/10 px-4 py-2 text-xs font-mono text-[#DCE3ED]"
+                  className="inline-flex items-center gap-2 rounded-xl bg-white/[0.04] hover:bg-white/[0.1] border border-white/10 px-4 py-2 text-xs font-mono text-[#E4E4E7]"
                 >
-                  <InstagramIcon className="w-3.5 h-3.5 text-[#A855F7]" />
+                  <InstagramIcon className="w-3.5 h-3.5 text-[#A1A1AA]" />
                   Instagram
                 </a>
               </div>
@@ -292,8 +282,8 @@ export function ContactSection() {
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
                 <div>
-                  <label htmlFor="fullName" className="block text-xs font-mono uppercase tracking-wider text-[#DCE3ED] mb-2">
-                    Full Name <span className="text-[#00C8FF]">*</span>
+                  <label htmlFor="fullName" className="block text-xs font-mono uppercase tracking-wider text-[#E4E4E7] mb-2">
+                    Full Name <span className="text-[#FFFFFF]">*</span>
                   </label>
                   <input
                     id="fullName"
@@ -310,8 +300,8 @@ export function ContactSection() {
                 </div>
 
                 <div>
-                  <label htmlFor="email" className="block text-xs font-mono uppercase tracking-wider text-[#DCE3ED] mb-2">
-                    Email Address <span className="text-[#00C8FF]">*</span>
+                  <label htmlFor="email" className="block text-xs font-mono uppercase tracking-wider text-[#E4E4E7] mb-2">
+                    Email Address <span className="text-[#FFFFFF]">*</span>
                   </label>
                   <input
                     id="email"
@@ -330,8 +320,8 @@ export function ContactSection() {
 
               <div className="grid grid-cols-1 sm:grid-cols-3 gap-5">
                 <div>
-                  <label htmlFor="phone" className="block text-xs font-mono uppercase tracking-wider text-[#DCE3ED] mb-2">
-                    Phone Number <span className="text-[#00C8FF]">*</span>
+                  <label htmlFor="phone" className="block text-xs font-mono uppercase tracking-wider text-[#E4E4E7] mb-2">
+                    Phone Number <span className="text-[#FFFFFF]">*</span>
                   </label>
                   <input
                     id="phone"
@@ -348,7 +338,7 @@ export function ContactSection() {
                 </div>
 
                 <div>
-                  <label htmlFor="company" className="block text-xs font-mono uppercase tracking-wider text-[#DCE3ED] mb-2">
+                  <label htmlFor="company" className="block text-xs font-mono uppercase tracking-wider text-[#E4E4E7] mb-2">
                     Company Name
                   </label>
                   <input
@@ -362,8 +352,8 @@ export function ContactSection() {
                 </div>
 
                 <div>
-                  <label htmlFor="country" className="block text-xs font-mono uppercase tracking-wider text-[#DCE3ED] mb-2">
-                    Country <span className="text-[#00C8FF]">*</span>
+                  <label htmlFor="country" className="block text-xs font-mono uppercase tracking-wider text-[#E4E4E7] mb-2">
+                    Country <span className="text-[#FFFFFF]">*</span>
                   </label>
                   <input
                     id="country"
@@ -382,8 +372,8 @@ export function ContactSection() {
 
               <div className="grid grid-cols-1 sm:grid-cols-3 gap-5">
                 <div>
-                  <label htmlFor="service" className="block text-xs font-mono uppercase tracking-wider text-[#DCE3ED] mb-2">
-                    Service Required <span className="text-[#00C8FF]">*</span>
+                  <label htmlFor="service" className="block text-xs font-mono uppercase tracking-wider text-[#E4E4E7] mb-2">
+                    Service Required <span className="text-[#FFFFFF]">*</span>
                   </label>
                   <select
                     id="service"
@@ -392,7 +382,7 @@ export function ContactSection() {
                     className={inputClasses}
                   >
                     {SERVICE_OPTIONS.map((opt) => (
-                      <option key={opt} value={opt} className="bg-[#080D1B]">
+                      <option key={opt} value={opt} className="bg-[#0B0B0D]">
                         {opt}
                       </option>
                     ))}
@@ -400,8 +390,8 @@ export function ContactSection() {
                 </div>
 
                 <div>
-                  <label htmlFor="budget" className="block text-xs font-mono uppercase tracking-wider text-[#DCE3ED] mb-2">
-                    Project Budget <span className="text-[#00C8FF]">*</span>
+                  <label htmlFor="budget" className="block text-xs font-mono uppercase tracking-wider text-[#E4E4E7] mb-2">
+                    Project Budget <span className="text-[#FFFFFF]">*</span>
                   </label>
                   <select
                     id="budget"
@@ -410,7 +400,7 @@ export function ContactSection() {
                     className={inputClasses}
                   >
                     {BUDGET_OPTIONS.map((b) => (
-                      <option key={b} value={b} className="bg-[#080D1B]">
+                      <option key={b} value={b} className="bg-[#0B0B0D]">
                         {b}
                       </option>
                     ))}
@@ -418,8 +408,8 @@ export function ContactSection() {
                 </div>
 
                 <div>
-                  <label htmlFor="timeline" className="block text-xs font-mono uppercase tracking-wider text-[#DCE3ED] mb-2">
-                    Project Timeline <span className="text-[#00C8FF]">*</span>
+                  <label htmlFor="timeline" className="block text-xs font-mono uppercase tracking-wider text-[#E4E4E7] mb-2">
+                    Project Timeline <span className="text-[#FFFFFF]">*</span>
                   </label>
                   <select
                     id="timeline"
@@ -428,7 +418,7 @@ export function ContactSection() {
                     className={inputClasses}
                   >
                     {TIMELINE_OPTIONS.map((t) => (
-                      <option key={t} value={t} className="bg-[#080D1B]">
+                      <option key={t} value={t} className="bg-[#0B0B0D]">
                         {t}
                       </option>
                     ))}
@@ -437,8 +427,8 @@ export function ContactSection() {
               </div>
 
               <div>
-                <label htmlFor="description" className="block text-xs font-mono uppercase tracking-wider text-[#DCE3ED] mb-2">
-                  Project Description <span className="text-[#00C8FF]">*</span>
+                <label htmlFor="description" className="block text-xs font-mono uppercase tracking-wider text-[#E4E4E7] mb-2">
+                  Project Description <span className="text-[#FFFFFF]">*</span>
                 </label>
                 <textarea
                   id="description"
@@ -457,11 +447,10 @@ export function ContactSection() {
               {submitResult && (
                 <div
                   role="status"
-                  className={`rounded-2xl p-4 flex items-start gap-3 border ${
-                    submitResult.ok
-                      ? "bg-emerald-500/10 border-emerald-400/35 text-emerald-200"
-                      : "bg-rose-500/10 border-rose-400/35 text-rose-200"
-                  }`}
+                  className={`rounded-2xl p-4 flex items-start gap-3 border ${submitResult.ok
+                    ? "bg-emerald-500/10 border-emerald-400/35 text-emerald-200"
+                    : "bg-rose-500/10 border-rose-400/35 text-rose-200"
+                    }`}
                 >
                   {submitResult.ok ? (
                     <CheckCircle2 className="w-5 h-5 text-emerald-400 shrink-0 mt-0.5" />
@@ -483,7 +472,7 @@ export function ContactSection() {
                 <MagneticButton
                   type="submit"
                   disabled={submitting}
-                  className="w-full sm:w-auto rounded-xl bg-gradient-to-r from-[#146EFF] via-[#7928CA] to-[#A855F7] px-8 py-4 text-sm sm:text-base font-semibold text-white shadow-[0_0_30px_-4px_rgba(20,110,255,0.6)] disabled:opacity-60 transition-all"
+                  className="w-full sm:w-auto rounded-xl bg-gradient-to-r from-white via-zinc-200 to-zinc-300 px-8 py-4 text-sm sm:text-base font-semibold text-black shadow-[0_0_30px_-4px_rgba(255,255,255,0.6)] disabled:opacity-60 transition-all"
                 >
                   <span className="flex items-center justify-center gap-2">
                     <Send className="w-4 h-4" />

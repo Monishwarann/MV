@@ -6,7 +6,7 @@ import { CTASection } from "@/components/CTASection";
 export const metadata: Metadata = {
   title: "Industries We Serve",
   description:
-    "Discover how VM Technologies builds tailored software, AI, and cloud platforms for Healthcare, Education, Banking, Manufacturing, Automotive, Retail, Logistics, Real Estate, Media, and IT.",
+    "Discover how MV Technologies builds tailored software, AI, and cloud platforms for Healthcare, Education, Banking, Manufacturing, Automotive, Retail, Logistics, Real Estate, Media, and IT.",
 };
 
 export default function IndustriesPage() {
@@ -16,7 +16,7 @@ export default function IndustriesPage() {
         eyebrow="Industries We Serve"
         title="Technology Tailored to"
         highlight="Every Sector."
-        description="Explore how VM Technologies solves real-world industry challenges across ten core verticals with scalable software, AI, and cloud engineering."
+        description="Explore how MV Technologies solves real-world industry challenges across ten core verticals with scalable software, AI, and cloud engineering."
       />
       <SolutionsSection />
       <CTASection />

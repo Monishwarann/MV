@@ -13,7 +13,7 @@ import {
   CheckSquare,
   ArrowUpRight,
 } from "lucide-react";
-import { TECH_CATEGORIES } from "@/data/vmData";
+import { TECH_CATEGORIES } from "@/data/MVData";
 
 const CATEGORY_ICONS: Record<string, React.ReactNode> = {
   frontend: <Code2 className="w-4 h-4" />,
@@ -34,7 +34,7 @@ export function TechStackSection() {
     <section id="technologies" className="relative py-24 sm:py-32 bg-[#050505] overflow-hidden">
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute top-1/2 right-0 w-[520px] h-[520px] rounded-full bg-[#7928CA]/14 blur-[160px]"
+        className="pointer-events-none absolute top-1/2 right-0 w-[520px] h-[520px] rounded-full bg-[#D4D4D8]/14 blur-[160px]"
       />
 
       <div className="relative z-10 mx-auto max-w-7xl px-5 sm:px-8 lg:px-10">
@@ -46,18 +46,18 @@ export function TechStackSection() {
             transition={{ duration: 0.7 }}
             className="max-w-2xl"
           >
-            <span className="inline-block text-xs font-mono uppercase tracking-[0.24em] text-[#00C8FF] mb-3">
+            <span className="inline-block text-xs font-mono uppercase tracking-[0.24em] text-[#FFFFFF] mb-3">
               Technology Ecosystem
             </span>
             <h2 className="font-[family-name:var(--font-space)] text-3xl sm:text-5xl font-bold tracking-tight text-white">
               Modern Stack.{" "}
-              <span className="text-gradient-vm">Enterprise Depth.</span>
+              <span className="text-gradient-MV">Enterprise Depth.</span>
             </h2>
           </motion.div>
 
           <Link
             href="/technologies"
-            className="inline-flex items-center gap-1.5 text-xs font-mono uppercase tracking-wider text-[#00C8FF] hover:text-white shrink-0"
+            className="inline-flex items-center gap-1.5 text-xs font-mono uppercase tracking-wider text-[#FFFFFF] hover:text-white shrink-0"
           >
             Full Technology Matrix
             <ArrowUpRight className="w-4 h-4" />
@@ -72,20 +72,19 @@ export function TechStackSection() {
                 key={cat.id}
                 type="button"
                 onClick={() => setActiveCatId(cat.id)}
-                className={`relative inline-flex items-center gap-2 rounded-2xl px-4 py-2.5 text-xs sm:text-sm font-medium transition-colors ${
-                  isSelected
+                className={`relative inline-flex items-center gap-2 rounded-2xl px-4 py-2.5 text-xs sm:text-sm font-medium transition-colors ${isSelected
                     ? "text-white"
-                    : "text-[#AAB3C5] hover:text-white bg-white/[0.02] border border-white/10"
-                }`}
+                    : "text-[#A1A1AA] hover:text-white bg-white/[0.02] border border-white/10"
+                  }`}
               >
                 {isSelected && (
                   <motion.span
                     layoutId="tech-tab-pill"
                     transition={{ type: "spring", stiffness: 360, damping: 28 }}
-                    className="absolute inset-0 rounded-2xl bg-gradient-to-r from-[#146EFF]/40 via-[#7928CA]/40 to-[#A855F7]/30 border border-[#00C8FF]/50 shadow-[0_0_24px_-6px_rgba(0,200,255,0.45)]"
+                    className="absolute inset-0 rounded-2xl bg-gradient-to-r from-[#FFFFFF]/40 via-[#D4D4D8]/40 to-[#A1A1AA]/30 border border-[#FFFFFF]/50 shadow-[0_0_24px_-6px_rgba(255,255,255,0.45)]"
                   />
                 )}
-                <span className="relative z-10 text-[#00C8FF]">
+                <span className="relative z-10 text-[#FFFFFF]">
                   {CATEGORY_ICONS[cat.id]}
                 </span>
                 <span className="relative z-10">{cat.label}</span>
@@ -105,14 +104,14 @@ export function TechStackSection() {
           >
             <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pb-7 border-b border-white/10">
               <div>
-                <span className="text-xs font-mono uppercase tracking-[0.2em] text-[#00C8FF]">
+                <span className="text-xs font-mono uppercase tracking-[0.2em] text-[#FFFFFF]">
                   {activeCategory.label}
                 </span>
-                <p className="mt-1.5 text-sm sm:text-base text-[#DCE3ED]">
+                <p className="mt-1.5 text-sm sm:text-base text-[#E4E4E7]">
                   {activeCategory.description}
                 </p>
               </div>
-              <span className="self-start sm:self-center text-xs font-mono px-3 py-1.5 rounded-xl bg-white/[0.04] border border-white/10 text-[#DCE3ED]">
+              <span className="self-start sm:self-center text-xs font-mono px-3 py-1.5 rounded-xl bg-white/[0.04] border border-white/10 text-[#E4E4E7]">
                 {activeCategory.items.length} Technologies
               </span>
             </div>
@@ -125,7 +124,7 @@ export function TechStackSection() {
                   animate={{ opacity: 1, scale: 1 }}
                   transition={{ duration: 0.25, delay: idx * 0.03 }}
                   whileHover={{ y: -4 }}
-                  className="group rounded-2xl bg-[#080D1B]/90 border border-white/10 hover:border-[#00C8FF]/50 p-5 transition-all"
+                  className="group rounded-2xl bg-[#0B0B0D]/90 border border-white/10 hover:border-[#FFFFFF]/50 p-5 transition-all"
                 >
                   <div className="flex items-center justify-between mb-3">
                     <div
@@ -144,7 +143,7 @@ export function TechStackSection() {
                   <h3 className="font-[family-name:var(--font-space)] text-lg font-semibold text-white">
                     {tech.name}
                   </h3>
-                  <p className="mt-1 text-xs font-mono text-[#AAB3C5]">
+                  <p className="mt-1 text-xs font-mono text-[#A1A1AA]">
                     {tech.role}
                   </p>
                 </motion.div>

@@ -104,9 +104,9 @@ export async function POST(request: NextRequest) {
       );
     }
 
-    const referenceId = `VM-${Date.now().toString(36).toUpperCase()}`;
+    const referenceId = `MV-${Date.now().toString(36).toUpperCase()}`;
 
-    console.info("[VM Technologies Contact Enquiry]", {
+    console.info("[MV Technologies Contact Enquiry]", {
       referenceId,
       fullName,
       email,
@@ -124,7 +124,7 @@ export async function POST(request: NextRequest) {
         ok: true,
         referenceId,
         message:
-          "Thank you! Your project enquiry has been received by VM Technologies.",
+          "Thank you! Your project enquiry has been received by MV Technologies.",
       },
       { status: 201 }
     );

@@ -2,14 +2,11 @@
 
 :root {
   --bg-black: #050505;
-  --bg-navy: #080d1b;
-  --bg-dark-grey: #171b25;
-  --electric-blue: #146eff;
-  --neon-blue: #00c8ff;
-  --royal-purple: #7928ca;
-  --violet: #a855f7;
-  --metallic-silver: #dce3ed;
-  --light-grey: #aab3c5;
+  --bg-charcoal: #0b0b0d;
+  --bg-dark-grey: #141417;
+  --pure-white: #ffffff;
+  --silver: #e4e4e7;
+  --light-grey: #a1a1aa;
 }
 
 @theme inline {
@@ -34,11 +31,11 @@ body {
 }
 
 ::selection {
-  background: rgba(20, 110, 255, 0.38);
+  background: rgba(255, 255, 255, 0.25);
   color: #ffffff;
 }
 
-/* Custom Scrollbar */
+/* Custom Monochrome Scrollbar */
 ::-webkit-scrollbar {
   width: 8px;
 }
@@ -48,20 +45,20 @@ body {
 }
 
 ::-webkit-scrollbar-thumb {
-  background: linear-gradient(180deg, #146eff, #7928ca);
+  background: linear-gradient(180deg, #ffffff, #52525b);
   border-radius: 9999px;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: linear-gradient(180deg, #00c8ff, #a855f7);
+  background: linear-gradient(180deg, #ffffff, #a1a1aa);
 }
 
-/* Digital Grid Background */
+/* Monochrome Digital Grid Background */
 .bg-digital-grid {
   background-size: 60px 60px;
   background-image:
-    linear-gradient(to right, rgba(20, 110, 255, 0.07) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(121, 40, 202, 0.07) 1px, transparent 1px);
+    linear-gradient(to right, rgba(255, 255, 255, 0.055) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.055) 1px, transparent 1px);
   mask-image: radial-gradient(ellipse 85% 75% at 50% 40%, #000 35%, transparent 100%);
 }
 
@@ -82,12 +79,12 @@ body {
 .glass-panel {
   background: linear-gradient(
     145deg,
-    rgba(23, 27, 37, 0.72) 0%,
-    rgba(8, 13, 27, 0.58) 100%
+    rgba(24, 24, 27, 0.72) 0%,
+    rgba(10, 10, 12, 0.62) 100%
   );
   backdrop-filter: blur(18px);
   -webkit-backdrop-filter: blur(18px);
-  border: 1px solid rgba(220, 227, 237, 0.12);
+  border: 1px solid rgba(255, 255, 255, 0.12);
 }
 
 .glass-panel-hover {
@@ -95,28 +92,28 @@ body {
 }
 
 .glass-panel-hover:hover {
-  border-color: rgba(0, 200, 255, 0.45);
+  border-color: rgba(255, 255, 255, 0.42);
   box-shadow:
-    0 20px 55px -15px rgba(20, 110, 255, 0.25),
-    0 0 28px -6px rgba(121, 40, 202, 0.22);
+    0 20px 55px -15px rgba(255, 255, 255, 0.12),
+    0 0 24px -6px rgba(255, 255, 255, 0.1);
 }
 
-/* Blue-Purple Brand Gradient Text */
-.text-gradient-vm {
-  background: linear-gradient(135deg, #00c8ff 0%, #146eff 38%, #a855f7 76%, #dce3ed 100%);
+/* Monochrome Silver-White Gradient Text */
+.text-gradient-MV {
+  background: linear-gradient(135deg, #ffffff 0%, #e4e4e7 42%, #a1a1aa 76%, #ffffff 100%);
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
 }
 
 .text-metallic {
-  background: linear-gradient(180deg, #ffffff 0%, #dce3ed 55%, #aab3c5 100%);
+  background: linear-gradient(180deg, #ffffff 0%, #e4e4e7 55%, #a1a1aa 100%);
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
 }
 
-/* Animated Gradient Border */
+/* Animated Monochrome Gradient Border */
 @keyframes borderFlow {
   0% {
     background-position: 0% 50%;
@@ -130,12 +127,11 @@ body {
 }
 
 .animated-gradient-border {
-  background: linear-gradient(90deg, #146eff, #00c8ff, #7928ca, #a855f7, #146eff);
+  background: linear-gradient(90deg, #ffffff, #52525b, #e4e4e7, #27272a, #ffffff);
   background-size: 300% 300%;
   animation: borderFlow 6s ease infinite;
 }
 
-/* Hide default cursor on desktop when custom cursor active */
 @media (pointer: fine) {
   body.custom-cursor-enabled,
   body.custom-cursor-enabled a,

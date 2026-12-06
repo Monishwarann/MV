@@ -19,7 +19,7 @@ import {
   ArrowRight,
   ArrowUpRight,
 } from "lucide-react";
-import { INDUSTRIES } from "@/data/vmData";
+import { INDUSTRIES } from "@/data/MVData";
 
 const INDUSTRY_ICONS: Record<string, React.ReactNode> = {
   healthcare: <HeartPulse className="w-4 h-4" />,
@@ -39,10 +39,10 @@ export function SolutionsSection() {
   const current = INDUSTRIES.find((i) => i.id === activeId) ?? INDUSTRIES[0];
 
   return (
-    <section id="industries" className="relative py-24 sm:py-32 bg-[#080D1B] overflow-hidden">
+    <section id="industries" className="relative py-24 sm:py-32 bg-[#0B0B0D] overflow-hidden">
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute top-1/4 -left-32 w-[480px] h-[480px] rounded-full bg-[#00C8FF]/10 blur-[150px]"
+        className="pointer-events-none absolute top-1/4 -left-32 w-[480px] h-[480px] rounded-full bg-[#FFFFFF]/10 blur-[150px]"
       />
 
       <div className="relative z-10 mx-auto max-w-7xl px-5 sm:px-8 lg:px-10">
@@ -54,18 +54,18 @@ export function SolutionsSection() {
             transition={{ duration: 0.7 }}
             className="max-w-2xl"
           >
-            <span className="inline-block text-xs font-mono uppercase tracking-[0.24em] text-[#00C8FF] mb-3">
+            <span className="inline-block text-xs font-mono uppercase tracking-[0.24em] text-[#FFFFFF] mb-3">
               Industries We Serve
             </span>
             <h2 className="font-[family-name:var(--font-space)] text-3xl sm:text-5xl font-bold tracking-tight text-white">
               Domain-Engineered{" "}
-              <span className="text-gradient-vm">Industry Solutions.</span>
+              <span className="text-gradient-MV">Industry Solutions.</span>
             </h2>
           </motion.div>
 
           <Link
             href="/industries"
-            className="inline-flex items-center gap-2 text-xs font-mono uppercase tracking-wider text-[#00C8FF] hover:text-white transition-colors"
+            className="inline-flex items-center gap-2 text-xs font-mono uppercase tracking-wider text-[#FFFFFF] hover:text-white transition-colors"
           >
             Explore All 10 Industries
             <ArrowUpRight className="w-4 h-4" />
@@ -82,14 +82,13 @@ export function SolutionsSection() {
                   key={ind.id}
                   type="button"
                   onClick={() => setActiveId(ind.id)}
-                  className={`group flex items-center justify-between rounded-2xl px-4 py-3 text-left transition-all border ${
-                    isSelected
-                      ? "bg-gradient-to-r from-[#146EFF]/25 via-[#7928CA]/20 to-transparent border-[#00C8FF]/50 text-white shadow-[0_0_24px_-8px_rgba(0,200,255,0.4)]"
-                      : "bg-[#050505]/50 border-white/10 text-[#AAB3C5] hover:text-white hover:bg-white/[0.04]"
-                  }`}
+                  className={`group flex items-center justify-between rounded-2xl px-4 py-3 text-left transition-all border ${isSelected
+                      ? "bg-gradient-to-r from-[#FFFFFF]/25 via-[#D4D4D8]/20 to-transparent border-[#FFFFFF]/50 text-white shadow-[0_0_24px_-8px_rgba(255,255,255,0.4)]"
+                      : "bg-[#050505]/50 border-white/10 text-[#A1A1AA] hover:text-white hover:bg-white/[0.04]"
+                    }`}
                 >
                   <div className="flex items-center gap-3">
-                    <span className={isSelected ? "text-[#00C8FF]" : "text-[#AAB3C5]"}>
+                    <span className={isSelected ? "text-[#FFFFFF]" : "text-[#A1A1AA]"}>
                       {INDUSTRY_ICONS[ind.id]}
                     </span>
                     <span className="font-[family-name:var(--font-space)] text-sm font-medium">
@@ -97,9 +96,8 @@ export function SolutionsSection() {
                     </span>
                   </div>
                   <ArrowRight
-                    className={`hidden lg:block w-4 h-4 transition-transform ${
-                      isSelected ? "text-[#00C8FF] opacity-100" : "opacity-0 -translate-x-2"
-                    }`}
+                    className={`hidden lg:block w-4 h-4 transition-transform ${isSelected ? "text-[#FFFFFF] opacity-100" : "opacity-0 -translate-x-2"
+                      }`}
                   />
                 </button>
               );
@@ -124,13 +122,13 @@ export function SolutionsSection() {
                 />
 
                 <div className="relative z-10">
-                  <span className="text-xs font-mono uppercase tracking-[0.2em] text-[#00C8FF]">
+                  <span className="text-xs font-mono uppercase tracking-[0.2em] text-[#FFFFFF]">
                     Industry Blueprint
                   </span>
                   <h3 className="mt-2 font-[family-name:var(--font-space)] text-2xl sm:text-3xl font-bold text-white">
                     {current.name}
                   </h3>
-                  <p className="mt-2 text-sm text-[#AAB3C5]">{current.shortDesc}</p>
+                  <p className="mt-2 text-sm text-[#A1A1AA]">{current.shortDesc}</p>
 
                   <div className="mt-7 space-y-5">
                     <div className="rounded-2xl bg-[#050505]/70 border border-white/10 p-5">
@@ -138,15 +136,15 @@ export function SolutionsSection() {
                         <AlertTriangle className="w-4 h-4" />
                         <span>Industry Challenge</span>
                       </div>
-                      <p className="text-sm sm:text-base text-[#DCE3ED] leading-relaxed">
+                      <p className="text-sm sm:text-base text-[#E4E4E7] leading-relaxed">
                         {current.challenge}
                       </p>
                     </div>
 
-                    <div className="rounded-2xl bg-gradient-to-br from-[#146EFF]/15 to-[#7928CA]/15 border border-[#00C8FF]/25 p-5">
-                      <div className="flex items-center gap-2 text-xs font-mono uppercase tracking-wider text-[#00C8FF] mb-2">
+                    <div className="rounded-2xl bg-gradient-to-br from-[#FFFFFF]/15 to-[#D4D4D8]/15 border border-[#FFFFFF]/25 p-5">
+                      <div className="flex items-center gap-2 text-xs font-mono uppercase tracking-wider text-[#FFFFFF] mb-2">
                         <Lightbulb className="w-4 h-4" />
-                        <span>VM Technologies Solution</span>
+                        <span>MV Technologies Solution</span>
                       </div>
                       <p className="text-sm sm:text-base text-white leading-relaxed">
                         {current.solution}
@@ -159,7 +157,7 @@ export function SolutionsSection() {
                       {current.techHighlights.map((t) => (
                         <span
                           key={t}
-                          className="text-xs font-mono px-3 py-1.5 rounded-lg bg-white/[0.04] border border-white/10 text-[#DCE3ED]"
+                          className="text-xs font-mono px-3 py-1.5 rounded-lg bg-white/[0.04] border border-white/10 text-[#E4E4E7]"
                         >
                           {t}
                         </span>
@@ -167,7 +165,7 @@ export function SolutionsSection() {
                     </div>
                     <Link
                       href="/industries"
-                      className="inline-flex items-center gap-1.5 text-xs font-mono uppercase tracking-wider text-[#00C8FF] hover:text-white"
+                      className="inline-flex items-center gap-1.5 text-xs font-mono uppercase tracking-wider text-[#FFFFFF] hover:text-white"
                     >
                       Learn More
                       <ArrowUpRight className="w-4 h-4" />

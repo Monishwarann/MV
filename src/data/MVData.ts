@@ -46,12 +46,11 @@ export interface DemoProject {
   label: "DEMONSTRATION PROJECT" | "CONCEPT ARCHITECTURE";
   title: string;
   category:
-    | "Web Development"
-    | "Mobile Applications"
-    | "AI Solutions"
-    | "Enterprise Software"
-    | "Automation"
-    | "Business Intelligence";
+  | "Web Development"
+  | "Mobile Applications"
+  | "AI Solutions"
+  | "Enterprise Software"
+  | "Business Intelligence";
   industry: string;
   description: string;
   stack: string[];
@@ -105,23 +104,18 @@ export const SERVICES: ServiceItem[] = [
     code: "01",
     title: "Software Development",
     shortDesc:
-      "Custom enterprise software, ERP, CRM, and workflow management systems engineered around your exact business operations.",
+      "Custom enterprise software and business management systems engineered around your exact operations.",
     longDesc:
       "We design and build bespoke software systems tailored to your operational workflows—prioritizing scalable architecture, enterprise security, long-term maintainability, and high performance.",
-    accent: "#146EFF",
+    accent: "#FFFFFF",
     capabilities: [
-      "Custom Software Development",
       "Enterprise Software",
       "Desktop Applications",
       "Business Management Systems",
-      "ERP Development",
-      "CRM Development",
-      "Workflow Management Systems",
       "Legacy Software Modernization",
-      "Software Integration",
-      "API Development",
+      "Software Integration"
     ],
-    technologies: ["TypeScript", "Node.js", "Python", "Java", ".NET", "PostgreSQL", "Docker"],
+    technologies: ["TypeScript", "Node.js", "Python", ".NET", "PostgreSQL", "Docker"],
     outcomes: [
       "Unified multi-department operations",
       "Reduced manual data entry and errors",
@@ -136,7 +130,7 @@ export const SERVICES: ServiceItem[] = [
       "Modern, responsive, and high-performance corporate websites, e-commerce storefronts, and custom web platforms.",
     longDesc:
       "Your website is your digital flagship. We engineer fast, SEO-friendly, visually unforgettable websites built on modern frontend frameworks and clean semantic markup.",
-    accent: "#00C8FF",
+    accent: "#FFFFFF",
     capabilities: [
       "Corporate Websites",
       "Business Websites",
@@ -144,7 +138,6 @@ export const SERVICES: ServiceItem[] = [
       "E-commerce Websites",
       "Landing Pages",
       "Dynamic Websites",
-      "CMS Development",
       "Custom Web Platforms",
       "Website Redesign",
       "SEO-Friendly Development",
@@ -157,44 +150,16 @@ export const SERVICES: ServiceItem[] = [
     ],
   },
   {
-    slug: "web-application-development",
-    code: "03",
-    title: "Web Application Development",
-    shortDesc:
-      "Powerful browser-based SaaS platforms, admin dashboards, customer portals, and real-time enterprise web apps.",
-    longDesc:
-      "We build interactive, data-intensive web applications capable of handling complex user roles, real-time updates, and third-party API ecosystems with zero friction.",
-    accent: "#7928CA",
-    capabilities: [
-      "SaaS Applications",
-      "Admin Dashboards",
-      "Customer Portals",
-      "Enterprise Web Applications",
-      "Booking Platforms",
-      "E-commerce Platforms",
-      "Management Dashboards",
-      "Real-Time Web Applications",
-      "Third-Party API Integration",
-    ],
-    technologies: ["React", "Next.js", "Angular", "Vue.js", "Node.js", "Python", "Java", ".NET"],
-    outcomes: [
-      "Role-based access & real-time telemetry",
-      "Seamless third-party payment & API sync",
-      "High-concurrency cloud-ready architecture",
-    ],
-  },
-  {
     slug: "mobile-app-development",
-    code: "04",
+    code: "03",
     title: "Mobile App Development",
     shortDesc:
-      "Native and cross-platform Android & iOS applications with fluid UI/UX, real-time tracking, and offline resilience.",
+      "Native and cross-platform Android application with fluid UI/UX, real-time tracking, and offline resilience.",
     longDesc:
-      "From consumer-facing mobile products to enterprise field apps, we deliver fast, intuitive Android and iOS experiences backed by reliable cloud APIs and push notifications.",
-    accent: "#A855F7",
+      "From consumer-facing mobile products to enterprise field apps, we deliver fast, intuitive Android experiences backed by reliable cloud APIs and push notifications.",
+    accent: "#A1A1AA",
     capabilities: [
       "Android App Development",
-      "iOS App Development",
       "Cross-Platform Applications",
       "Business Applications",
       "E-commerce Mobile Apps",
@@ -207,29 +172,28 @@ export const SERVICES: ServiceItem[] = [
       "Push Notifications",
       "App Maintenance and Updates",
     ],
-    technologies: ["Flutter", "React Native", "Kotlin", "Swift", "Firebase", "Android Studio", "Xcode"],
+    technologies: ["Flutter", "React Native", "Kotlin", "Jetpack Compose", "Firebase", "Android Studio"],
     outcomes: [
-      "60fps native-grade animations and gestures",
-      "Unified or native iOS & Android delivery",
-      "App Store & Play Store deployment readiness",
+      "120Hz native-grade animations and gestures",
+      "Native Kotlin & cross-platform mobile delivery",
+      "Google Play Store deployment readiness",
     ],
   },
   {
     slug: "ai-development",
-    code: "05",
+    code: "04",
     title: "Artificial Intelligence (AI) Development",
     shortDesc:
       "Intelligent chatbots, generative AI, LLM RAG systems, computer vision, voice AI, and predictive machine learning.",
     longDesc:
       "We develop intelligent AI-powered solutions that automate processes, analyze information, improve productivity, and create smarter digital experiences.",
-    accent: "#00C8FF",
+    accent: "#FFFFFF",
     capabilities: [
       "AI Chatbot Development",
       "Generative AI Development",
       "Machine Learning",
       "Large Language Model Integration",
       "Computer Vision",
-      "AI Automation",
       "Voice AI Development",
     ],
     technologies: [
@@ -251,39 +215,14 @@ export const SERVICES: ServiceItem[] = [
     ],
   },
   {
-    slug: "java-development",
-    code: "06",
-    title: "Java Development",
-    shortDesc:
-      "Mission-critical enterprise Java applications, Spring Boot microservices, and high-throughput REST APIs.",
-    longDesc:
-      "Built for organizations requiring rock-solid concurrency, strict type safety, and enterprise-grade backend reliability powered by Java and Spring Boot.",
-    accent: "#146EFF",
-    capabilities: [
-      "Enterprise Java Applications",
-      "Spring Boot Development",
-      "Backend Development",
-      "REST API Development",
-      "Microservices Architecture",
-      "Database Integration",
-      "Application Maintenance",
-    ],
-    technologies: ["Java", "Spring Boot", "Hibernate", "Maven", "REST APIs", "PostgreSQL", "Docker"],
-    outcomes: [
-      "High-throughput microservice resilience",
-      "Clean domain-driven backend architecture",
-      "Seamless enterprise database connectivity",
-    ],
-  },
-  {
     slug: "database-development",
-    code: "07",
+    code: "05",
     title: "Database Development",
     shortDesc:
       "High-integrity database architecture, SQL optimization, zero-downtime migrations, and resilient backup strategies.",
     longDesc:
       "Data is the foundation of every digital product. We design normalized, indexed, and fault-tolerant database systems across relational and NoSQL engines.",
-    accent: "#7928CA",
+    accent: "#D4D4D8",
     capabilities: [
       "Database Architecture",
       "Database Design",
@@ -303,13 +242,13 @@ export const SERVICES: ServiceItem[] = [
   },
   {
     slug: "dotnet-development",
-    code: "08",
+    code: "06",
     title: ".NET Development",
     shortDesc:
       "Enterprise ASP.NET Core applications, high-speed Web APIs, desktop software, and Azure cloud modernization.",
     longDesc:
       "We leverage Microsoft's modern .NET ecosystem to deliver secure, high-performance enterprise web APIs, desktop applications, and legacy system modernizations.",
-    accent: "#A855F7",
+    accent: "#A1A1AA",
     capabilities: [
       "ASP.NET Core Applications",
       "Enterprise Software",
@@ -328,19 +267,19 @@ export const SERVICES: ServiceItem[] = [
   },
   {
     slug: "microsoft-bi-development",
-    code: "09",
+    code: "07",
     title: "Microsoft BI Development",
     shortDesc:
       "Executive Power BI dashboards, automated reporting, ETL pipelines, and enterprise data warehousing.",
     longDesc:
       "Turn raw operational data into clear executive visibility. We build automated Power BI dashboards, SSIS data pipelines, and Azure data warehouses.",
-    accent: "#00C8FF",
+    accent: "#FFFFFF",
     capabilities: [
       "Power BI Dashboard Development",
       "Business Intelligence",
       "Data Visualization",
       "Data Analytics",
-      "Report Automation",
+      "Report Scheduling",
       "Data Warehousing",
       "Business Performance Monitoring",
     ],
@@ -352,65 +291,14 @@ export const SERVICES: ServiceItem[] = [
     ],
   },
   {
-    slug: "salesforce-development",
-    code: "10",
-    title: "Salesforce Development",
-    shortDesc:
-      "Tailored Salesforce CRM customization, Apex engineering, Lightning Web Components, and API integrations.",
-    longDesc:
-      "Maximize your CRM investment with custom Salesforce workflows, Apex automation, Lightning Web Components, and seamless third-party system integrations.",
-    accent: "#146EFF",
-    capabilities: [
-      "Salesforce Customization",
-      "CRM Development",
-      "Workflow Automation",
-      "Salesforce Integration",
-      "Apex Development",
-      "Lightning Components",
-      "Customer Management Solutions",
-    ],
-    technologies: ["Salesforce", "Apex", "Lightning Web Components", "SOQL", "Salesforce APIs"],
-    outcomes: [
-      "Streamlined sales & service pipelines",
-      "Custom Lightning UI tailored to your team",
-      "Bi-directional ERP & marketing sync",
-    ],
-  },
-  {
-    slug: "quality-automation",
-    code: "11",
-    title: "Quality Automation & Testing",
-    shortDesc:
-      "End-to-end automated testing suites, API verification, performance benchmarking, and continuous QA.",
-    longDesc:
-      "Ship with confidence. Our QA engineers build resilient Playwright, Selenium, and Cypress test suites alongside thorough manual, API, and performance testing.",
-    accent: "#7928CA",
-    capabilities: [
-      "Manual Testing",
-      "Automation Testing",
-      "API Testing",
-      "Functional Testing",
-      "Regression Testing",
-      "Performance Testing",
-      "Software Quality Assurance",
-      "Continuous Testing",
-    ],
-    technologies: ["Selenium", "Playwright", "Cypress", "Postman", "JUnit", "TestNG"],
-    outcomes: [
-      "Faster release cycles with zero regression",
-      "Automated cross-browser & API validation",
-      "Verified reliability under peak load",
-    ],
-  },
-  {
     slug: "cloud-devops",
-    code: "12",
+    code: "08",
     title: "Cloud & DevOps Solutions",
     shortDesc:
       "Automated CI/CD pipelines, Docker & Kubernetes orchestration, cloud migrations, and 24/7 observability.",
     longDesc:
       "We architect resilient cloud infrastructure and automated DevOps pipelines across AWS, Azure, and Google Cloud so your teams deploy faster and sleep better.",
-    accent: "#A855F7",
+    accent: "#A1A1AA",
     capabilities: [
       "Cloud Application Deployment",
       "Cloud Infrastructure",
@@ -418,7 +306,7 @@ export const SERVICES: ServiceItem[] = [
       "Containerization",
       "Application Monitoring",
       "Cloud Migration",
-      "DevOps Automation",
+      "Infrastructure as Code",
     ],
     technologies: ["AWS", "Microsoft Azure", "Google Cloud", "Docker", "Kubernetes", "GitHub Actions", "Jenkins"],
     outcomes: [
@@ -482,16 +370,6 @@ export const AI_CAPABILITIES: AICapability[] = [
   },
   {
     number: "06",
-    title: "AI Automation",
-    items: [
-      "Business workflow automation",
-      "Intelligent document processing",
-      "Automated data analysis",
-      "AI-powered task management",
-    ],
-  },
-  {
-    number: "07",
     title: "Voice AI Development",
     items: [
       "Voice assistants",
@@ -512,7 +390,7 @@ export const INDUSTRIES: IndustryItem[] = [
     solution:
       "Encrypted patient portals, role-based clinical dashboards, automated scheduling, and intelligent medical document processing.",
     techHighlights: ["Next.js", "PostgreSQL", "Azure / AWS", "AI Triage"],
-    accent: "#00C8FF",
+    accent: "#FFFFFF",
   },
   {
     id: "education",
@@ -523,7 +401,7 @@ export const INDUSTRIES: IndustryItem[] = [
     solution:
       "Modern cross-platform learning apps, live progress dashboards, automated grading workflows, and AI tutoring assistants.",
     techHighlights: ["React", "Flutter", "Python", "Gemini API"],
-    accent: "#146EFF",
+    accent: "#FFFFFF",
   },
   {
     id: "banking-finance",
@@ -534,18 +412,18 @@ export const INDUSTRIES: IndustryItem[] = [
     solution:
       "Hardened Java/.NET core APIs, real-time Power BI executive reporting, multi-factor auth, and predictive risk models.",
     techHighlights: ["Java Spring Boot", ".NET", "Power BI", "PostgreSQL"],
-    accent: "#7928CA",
+    accent: "#D4D4D8",
   },
   {
     id: "manufacturing",
     name: "Manufacturing",
-    shortDesc: "Custom ERP modules, computer vision QA inspection, and live inventory telemetry.",
+    shortDesc: "Custom operations modules, computer vision QA inspection, and live inventory telemetry.",
     challenge:
       "Disconnected shop-floor spreadsheets and reactive maintenance create costly production bottlenecks.",
     solution:
-      "Unified ERP/CRM systems, automated quality inspection via Computer Vision, and real-time supplier dashboards.",
-    techHighlights: ["Custom ERP", "Computer Vision", "SQL Server", "Docker"],
-    accent: "#A855F7",
+      "Unified operations and CRM systems, quality inspection via Computer Vision, and real-time supplier dashboards.",
+    techHighlights: ["Custom Software", "Computer Vision", "SQL Server", "Docker"],
+    accent: "#A1A1AA",
   },
   {
     id: "automotive",
@@ -556,7 +434,7 @@ export const INDUSTRIES: IndustryItem[] = [
     solution:
       "Interactive vehicle showcases, Salesforce CRM lead automation, mobile service apps, and fleet tracking.",
     techHighlights: ["Next.js", "Salesforce", "React Native", "Node.js"],
-    accent: "#00C8FF",
+    accent: "#FFFFFF",
   },
   {
     id: "retail-ecommerce",
@@ -567,7 +445,7 @@ export const INDUSTRIES: IndustryItem[] = [
     solution:
       "Custom Next.js e-commerce platforms, conversational AI shopping assistants, and unified inventory APIs.",
     techHighlights: ["Next.js", "Tailwind CSS", "OpenAI API", "MongoDB"],
-    accent: "#146EFF",
+    accent: "#FFFFFF",
   },
   {
     id: "logistics",
@@ -578,7 +456,7 @@ export const INDUSTRIES: IndustryItem[] = [
     solution:
       "Cross-platform driver apps with offline sync, live GPS telemetry dashboards, and automated dispatch alerts.",
     techHighlights: ["Flutter", "Firebase", "FastAPI", "Google Cloud"],
-    accent: "#7928CA",
+    accent: "#D4D4D8",
   },
   {
     id: "real-estate",
@@ -589,7 +467,7 @@ export const INDUSTRIES: IndustryItem[] = [
     solution:
       "High-speed property discovery platforms, Salesforce/custom CRM pipelines, and AI enquiry assistants.",
     techHighlights: ["React", "Next.js", "Salesforce", "AI Chatbots"],
-    accent: "#A855F7",
+    accent: "#A1A1AA",
   },
   {
     id: "media-entertainment",
@@ -600,7 +478,7 @@ export const INDUSTRIES: IndustryItem[] = [
     solution:
       "Edge-cached web platforms, ML recommendation engines, and scalable cloud media pipelines.",
     techHighlights: ["Next.js", "AWS", "PyTorch", "Kubernetes"],
-    accent: "#00C8FF",
+    accent: "#FFFFFF",
   },
   {
     id: "information-technology",
@@ -611,7 +489,7 @@ export const INDUSTRIES: IndustryItem[] = [
     solution:
       "Dedicated full-stack squads, Playwright/Cypress automation, CI/CD pipelines, and LLM developer tooling.",
     techHighlights: ["TypeScript", "Playwright", "Kubernetes", "LangChain"],
-    accent: "#146EFF",
+    accent: "#FFFFFF",
   },
 ];
 
@@ -620,12 +498,10 @@ export const TECH_CATEGORIES: TechCategory[] = [
     id: "frontend",
     label: "Frontend",
     description: "Responsive, high-FPS interfaces engineered for modern web browsers.",
-    accent: "#00C8FF",
+    accent: "#FFFFFF",
     items: [
       { name: "React", role: "Component UI Library" },
       { name: "Next.js", role: "Full-Stack SSR & Edge" },
-      { name: "Angular", role: "Enterprise SPA Framework" },
-      { name: "Vue.js", role: "Progressive Web UI" },
       { name: "HTML", role: "Semantic Markup" },
       { name: "CSS", role: "Modern Layout & Motion" },
       { name: "JavaScript", role: "Core Web Runtime" },
@@ -635,33 +511,29 @@ export const TECH_CATEGORIES: TechCategory[] = [
     id: "backend",
     label: "Backend",
     description: "Scalable server runtimes, enterprise APIs, and microservices.",
-    accent: "#146EFF",
+    accent: "#FFFFFF",
     items: [
       { name: "Node.js", role: "Event-Driven APIs" },
       { name: "Python", role: "FastAPI & AI Services" },
-      { name: "Java", role: "Spring Boot Enterprise" },
       { name: "C#", role: "Type-Safe Enterprise" },
       { name: ".NET", role: "ASP.NET Core Platform" },
-      { name: "PHP", role: "Web & CMS Backends" },
     ],
   },
   {
     id: "mobile",
     label: "Mobile",
-    description: "Native and cross-platform iOS & Android engineering.",
-    accent: "#A855F7",
+    description: "Native Android and cross-platform mobile engineering.",
+    accent: "#A1A1AA",
     items: [
       { name: "Flutter", role: "Cross-Platform Native" },
       { name: "React Native", role: "Unified Mobile Apps" },
-      { name: "Kotlin", role: "Native Android" },
-      { name: "Swift", role: "Native iOS" },
     ],
   },
   {
     id: "ai-ml",
     label: "AI & Machine Learning",
-    description: "LLMs, neural networks, computer vision, and intelligent automation.",
-    accent: "#00C8FF",
+    description: "LLMs, neural networks, computer vision, and intelligent workflows.",
+    accent: "#FFFFFF",
     items: [
       { name: "Python", role: "ML Core Runtime" },
       { name: "TensorFlow", role: "Deep Learning Models" },
@@ -675,7 +547,7 @@ export const TECH_CATEGORIES: TechCategory[] = [
     id: "database",
     label: "Database",
     description: "Relational, document, and real-time data persistence engines.",
-    accent: "#7928CA",
+    accent: "#D4D4D8",
     items: [
       { name: "MySQL", role: "Relational Storage" },
       { name: "PostgreSQL", role: "ACID Enterprise SQL" },
@@ -687,24 +559,21 @@ export const TECH_CATEGORIES: TechCategory[] = [
   {
     id: "cloud-devops",
     label: "Cloud & DevOps",
-    description: "Container orchestration, CI/CD automation, and cloud infrastructure.",
-    accent: "#146EFF",
+    description: "Container orchestration, CI/CD pipelines, and cloud infrastructure.",
+    accent: "#FFFFFF",
     items: [
-      { name: "AWS", role: "Amazon Cloud Services" },
-      { name: "Azure", role: "Microsoft Cloud" },
       { name: "Google Cloud", role: "GCP & Vertex AI" },
       { name: "Docker", role: "Containerization" },
       { name: "Kubernetes", role: "Cluster Orchestration" },
-      { name: "Jenkins", role: "CI/CD Automation" },
     ],
   },
   {
     id: "testing",
     label: "Testing",
     description: "Automated browser, regression, and API quality assurance.",
-    accent: "#A855F7",
+    accent: "#A1A1AA",
     items: [
-      { name: "Selenium", role: "Cross-Browser Automation" },
+      { name: "Selenium", role: "Cross-Browser Testing" },
       { name: "Playwright", role: "Modern E2E Testing" },
       { name: "Cypress", role: "Frontend Integration QA" },
       { name: "Postman", role: "API Contract Testing" },
@@ -770,108 +639,10 @@ export const PORTFOLIO_CATEGORIES = [
   "Mobile Applications",
   "AI Solutions",
   "Enterprise Software",
-  "Automation",
   "Business Intelligence",
 ] as const;
 
-export const DEMO_PROJECTS: DemoProject[] = [
-  {
-    id: "aether-ai-copilot",
-    label: "DEMONSTRATION PROJECT",
-    title: "AetherRAG Enterprise AI Copilot",
-    category: "AI Solutions",
-    industry: "Information Technology",
-    description:
-      "A demonstration RAG knowledge assistant and workflow automation platform enabling teams to query internal documentation with grounded citations.",
-    stack: ["Next.js", "Python", "FastAPI", "Gemini API", "LangChain", "Vector DB"],
-    architectureNotes: [
-      "Semantic chunking & vector retrieval pipeline",
-      "Role-aware citation and confidence scoring",
-      "Real-time streaming response interface",
-    ],
-    gradient: "from-[#146EFF]/30 via-[#7928CA]/25 to-[#00C8FF]/20",
-  },
-  {
-    id: "nexus-erp-suite",
-    label: "CONCEPT ARCHITECTURE",
-    title: "NexusCore ERP & Operations Portal",
-    category: "Enterprise Software",
-    industry: "Manufacturing",
-    description:
-      "A conceptual multi-department enterprise resource platform uniting inventory telemetry, vendor workflows, and automated approvals.",
-    stack: ["React", "Java", "Spring Boot", "PostgreSQL", "Docker", "AWS"],
-    architectureNotes: [
-      "Microservices event bus for inventory updates",
-      "Granular role-based access control & audit logs",
-      "Automated purchase-order approval workflows",
-    ],
-    gradient: "from-[#7928CA]/30 via-[#146EFF]/20 to-[#A855F7]/20",
-  },
-  {
-    id: "pulse-mobile-fleet",
-    label: "DEMONSTRATION PROJECT",
-    title: "PulseTrack Logistics & Field App",
-    category: "Mobile Applications",
-    industry: "Logistics and Transportation",
-    description:
-      "A cross-platform mobile demonstration showcasing offline-first driver checklists, live GPS route tracking, and instant dispatch notifications.",
-    stack: ["Flutter", "Firebase", "Node.js", "Google Cloud", "Kotlin"],
-    architectureNotes: [
-      "Offline-resilient local queue with auto-sync",
-      "Real-time geolocation stream & geofence alerts",
-      "Push notification dispatch engine",
-    ],
-    gradient: "from-[#00C8FF]/30 via-[#146EFF]/20 to-[#7928CA]/25",
-  },
-  {
-    id: "veloce-web-platform",
-    label: "CONCEPT ARCHITECTURE",
-    title: "Veloce Headless Commerce Flagship",
-    category: "Web Development",
-    industry: "Retail and E-commerce",
-    description:
-      "A high-speed headless e-commerce web demonstration built for sub-second navigation, AI product search, and seamless mobile checkout.",
-    stack: ["Next.js", "TypeScript", "Tailwind CSS", "MongoDB", "OpenAI API", "Vercel"],
-    architectureNotes: [
-      "Edge-cached catalog & instant search filtering",
-      "Conversational AI product recommendation drawer",
-      "Accessible, responsive checkout experience",
-    ],
-    gradient: "from-[#A855F7]/30 via-[#146EFF]/25 to-[#00C8FF]/20",
-  },
-  {
-    id: "sentinel-qa-pipeline",
-    label: "DEMONSTRATION PROJECT",
-    title: "Sentinel Continuous QA & CI Engine",
-    category: "Automation",
-    industry: "Information Technology",
-    description:
-      "An automated regression and API testing demonstration integrating Playwright end-to-end suites with GitHub Actions and Slack reporting.",
-    stack: ["Playwright", "Cypress", "Postman", "GitHub Actions", "Docker"],
-    architectureNotes: [
-      "Parallelized cross-browser test execution",
-      "Automated API contract & latency assertions",
-      "Visual diff reporting on every pull request",
-    ],
-    gradient: "from-[#146EFF]/25 via-[#00C8FF]/20 to-[#7928CA]/30",
-  },
-  {
-    id: "vertex-powerbi-hub",
-    label: "CONCEPT ARCHITECTURE",
-    title: "Vertex Executive BI Command Hub",
-    category: "Business Intelligence",
-    industry: "Banking and Finance",
-    description:
-      "A Microsoft BI architecture concept unifying SQL Server data warehouses, automated SSIS pipelines, and interactive Power BI executive scorecards.",
-    stack: ["Power BI", "SQL Server", "SSIS", "Azure Data Services", ".NET"],
-    architectureNotes: [
-      "Automated nightly ETL data warehouse refresh",
-      "Row-level security for regional leadership",
-      "Drill-through financial variance dashboards",
-    ],
-    gradient: "from-[#7928CA]/30 via-[#00C8FF]/20 to-[#146EFF]/25",
-  },
-];
+export const DEMO_PROJECTS: DemoProject[] = [];
 
 export const WHY_CHOOSE_ITEMS: Differentiator[] = [
   {
@@ -879,55 +650,55 @@ export const WHY_CHOOSE_ITEMS: Differentiator[] = [
     title: "End-to-End Technology Solutions",
     description:
       "From UI/UX strategy and custom software to AI, BI, QA, and cloud DevOps—one unified engineering partner.",
-    accent: "#00C8FF",
+    accent: "#FFFFFF",
   },
   {
     number: "02",
     title: "Modern Technology Stack",
     description:
       "Proven, future-ready frameworks across Next.js, Java, .NET, Flutter, Python AI, and multi-cloud platforms.",
-    accent: "#146EFF",
+    accent: "#FFFFFF",
   },
   {
     number: "03",
     title: "Scalable Software Architecture",
     description:
       "Modular codebases and indexed data layers engineered to handle growth without costly re-architectures.",
-    accent: "#7928CA",
+    accent: "#D4D4D8",
   },
   {
     number: "04",
     title: "Intelligent AI Integration",
     description:
       "Practical LLMs, RAG assistants, and machine learning pipelines embedded securely into real workflows.",
-    accent: "#A855F7",
+    accent: "#A1A1AA",
   },
   {
     number: "05",
     title: "Quality-Focused Development",
     description:
       "Automated Playwright & API testing, strict type safety, and security best practices baked into every sprint.",
-    accent: "#00C8FF",
+    accent: "#FFFFFF",
   },
   {
     number: "06",
     title: "Business-Oriented Approach",
     description:
       "Every technical decision is tied to measurable efficiency, customer conversion, and strategic ROI.",
-    accent: "#146EFF",
+    accent: "#FFFFFF",
   },
   {
     number: "07",
     title: "Transparent Communication",
     description:
       "Direct engineer access, clear sprint demos, and honest milestone tracking from discovery to launch.",
-    accent: "#7928CA",
+    accent: "#D4D4D8",
   },
   {
     number: "08",
     title: "Long-Term Technical Support",
     description:
       "Dedicated post-launch monitoring, security updates, performance tuning, and continuous evolution.",
-    accent: "#A855F7",
+    accent: "#A1A1AA",
   },
 ];

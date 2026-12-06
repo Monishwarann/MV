@@ -6,7 +6,7 @@ import { CTASection } from "@/components/CTASection";
 export const metadata: Metadata = {
   title: "Our Work",
   description:
-    "Explore VM Technologies' demonstration projects and concept architectures across Web Development, Mobile Applications, AI Solutions, Enterprise Software, Automation, and Business Intelligence.",
+    "Explore MV Technologies' demonstration projects and concept architectures across Web Development, Mobile Applications, AI Solutions, Enterprise Software, Automation, and Business Intelligence.",
 };
 
 export default function WorkPage() {
@@ -16,7 +16,7 @@ export default function WorkPage() {
         eyebrow="Our Work & Portfolio"
         title="Demonstration &"
         highlight="Concept Showcases."
-        description="Reference architectures and demonstration builds illustrating how VM Technologies approaches web, mobile, AI, BI, and enterprise software."
+        description="Reference architectures and demonstration builds illustrating how MV Technologies approaches web, mobile, AI, BI, and enterprise software."
       />
       <ProjectsSection />
       <CTASection />

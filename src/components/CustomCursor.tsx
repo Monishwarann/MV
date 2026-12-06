@@ -15,7 +15,7 @@ export function CustomCursor() {
     const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     if (!isFinePointer || prefersReducedMotion) return;
 
-    setEnabled(true);
+    const initRaf = requestAnimationFrame(() => setEnabled(true));
     document.body.classList.add("custom-cursor-enabled");
 
     let mouseX = window.innerWidth / 2;
@@ -76,6 +76,7 @@ export function CustomCursor() {
       window.removeEventListener("mousemove", onMouseMove);
       window.removeEventListener("mousedown", onMouseDown);
       window.removeEventListener("mouseup", onMouseUp);
+      cancelAnimationFrame(initRaf);
       cancelAnimationFrame(rafId);
     };
   }, []);
@@ -91,7 +92,7 @@ export function CustomCursor() {
         className="pointer-events-none fixed top-0 left-0 z-10 -translate-x-1/2 -translate-y-1/2 w-[380px] h-[380px] rounded-full opacity-25 blur-[90px] transition-opacity duration-300"
         style={{
           background:
-            "radial-gradient(circle, rgba(59,130,246,0.42) 0%, rgba(139,92,246,0.22) 45%, transparent 72%)",
+            "radial-gradient(circle, rgba(255,255,255,0.22) 0%, rgba(161,161,170,0.12) 45%, transparent 72%)",
         }}
       />
 
@@ -101,14 +102,14 @@ export function CustomCursor() {
         aria-hidden="true"
         className={`pointer-events-none fixed top-0 left-0 z-[9998] -translate-x-1/2 -translate-y-1/2 rounded-full border transition-[width,height,border-color,background-color] duration-200 ease-out flex items-center justify-center ${
           hoverState === "view"
-            ? "w-14 h-14 border-cyan-400/80 bg-cyan-500/10 backdrop-blur-[2px]"
+            ? "w-14 h-14 border-white/85 bg-white/10 backdrop-blur-[2px]"
             : hoverState === "pointer"
-            ? "w-11 h-11 border-violet-400/80 bg-violet-500/10"
-            : "w-8 h-8 border-slate-300/40"
+            ? "w-11 h-11 border-white/75 bg-white/10"
+            : "w-8 h-8 border-zinc-400/45"
         } ${isPressed ? "scale-75" : "scale-100"}`}
       >
         {hoverState === "view" && (
-          <span className="text-[9px] font-mono tracking-widest text-cyan-200 uppercase">
+          <span className="text-[9px] font-mono tracking-widest text-white uppercase">
             View
           </span>
         )}
@@ -120,7 +121,7 @@ export function CustomCursor() {
         aria-hidden="true"
         className={`pointer-events-none fixed top-0 left-0 z-[9999] -translate-x-1/2 -translate-y-1/2 rounded-full transition-[width,height,background-color] duration-150 ${
           hoverState === "pointer"
-            ? "w-2 h-2 bg-cyan-400 shadow-[0_0_12px_#22d3ee]"
+            ? "w-2 h-2 bg-white shadow-[0_0_12px_#ffffff]"
             : hoverState === "view"
             ? "w-1.5 h-1.5 bg-transparent"
             : "w-1.5 h-1.5 bg-white shadow-[0_0_8px_rgba(255,255,255,0.8)]"

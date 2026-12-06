@@ -16,21 +16,21 @@ export function PageHero({ eyebrow, title, highlight, description }: PageHeroPro
       />
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute -top-24 left-1/3 w-[520px] h-[380px] rounded-full bg-[#146EFF]/18 blur-[150px]"
+        className="pointer-events-none absolute -top-24 left-1/3 w-[520px] h-[380px] rounded-full bg-[#FFFFFF]/18 blur-[150px]"
       />
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute top-0 right-1/4 w-[420px] h-[340px] rounded-full bg-[#7928CA]/18 blur-[150px]"
+        className="pointer-events-none absolute top-0 right-1/4 w-[420px] h-[340px] rounded-full bg-[#D4D4D8]/18 blur-[150px]"
       />
 
       <div className="relative z-10 mx-auto max-w-7xl px-5 sm:px-8 lg:px-10">
-        <span className="inline-block text-xs font-mono uppercase tracking-[0.26em] text-[#00C8FF] mb-4">
+        <span className="inline-block text-xs font-mono uppercase tracking-[0.26em] text-[#FFFFFF] mb-4">
           {eyebrow}
         </span>
         <h1 className="font-[family-name:var(--font-space)] text-4xl sm:text-5xl lg:text-6xl font-bold tracking-tight text-white max-w-4xl leading-[1.08]">
-          {title} <span className="text-gradient-vm">{highlight}</span>
+          {title} <span className="text-gradient-MV">{highlight}</span>
         </h1>
-        <p className="mt-5 max-w-2xl text-base sm:text-lg text-[#AAB3C5] leading-relaxed">
+        <p className="mt-5 max-w-2xl text-base sm:text-lg text-[#A1A1AA] leading-relaxed">
           {description}
         </p>
       </div>

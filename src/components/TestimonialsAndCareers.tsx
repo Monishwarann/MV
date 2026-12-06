@@ -12,7 +12,7 @@ const TESTIMONIAL_SLOTS = [
   },
   {
     slot: "Client Review Slot 02",
-    projectType: "AI & Automation System",
+    projectType: "AI & Intelligence System",
     note: "Verified client feedback will appear here upon project launch and client sign-off.",
   },
   {
@@ -109,7 +109,7 @@ export function TestimonialsAndCareers() {
               </div>
               <h2 className="font-[family-name:var(--font-space)] text-2xl sm:text-4xl font-bold text-white">
                 Build the Future With{" "}
-                <span className="text-gradient-vm">Us.</span>
+                <span className="text-gradient-MV">Us.</span>
               </h2>
               <p className="mt-3 text-sm sm:text-base text-slate-300 leading-relaxed">
                 We are always interested in meeting ambitious full-stack

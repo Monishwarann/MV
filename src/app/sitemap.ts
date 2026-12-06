@@ -1,8 +1,8 @@
 import type { MetadataRoute } from "next";
-import { SERVICES } from "@/data/vmData";
+import { SERVICES } from "@/data/MVData";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const baseUrl = "https://vmtechnologies.com";
+  const baseUrl = "https://MVtechnologies.com";
 
   const staticRoutes = [
     "",

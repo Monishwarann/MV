@@ -3,14 +3,14 @@
 import React from "react";
 import { motion } from "framer-motion";
 import { ShieldCheck } from "lucide-react";
-import { WHY_CHOOSE_ITEMS } from "@/data/vmData";
+import { WHY_CHOOSE_ITEMS } from "@/data/MVData";
 
 export function WhyChooseSection() {
   return (
     <section className="relative py-24 sm:py-32 bg-[#050505] overflow-hidden">
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute top-1/2 left-1/4 w-[520px] h-[360px] rounded-full bg-[#146EFF]/12 blur-[150px]"
+        className="pointer-events-none absolute top-1/2 left-1/4 w-[520px] h-[360px] rounded-full bg-[#FFFFFF]/12 blur-[150px]"
       />
 
       <div className="relative z-10 mx-auto max-w-7xl px-5 sm:px-8 lg:px-10">
@@ -21,12 +21,12 @@ export function WhyChooseSection() {
           transition={{ duration: 0.7 }}
           className="max-w-3xl mb-14"
         >
-          <span className="inline-block text-xs font-mono uppercase tracking-[0.24em] text-[#00C8FF] mb-3">
-            Why Choose VM Technologies
+          <span className="inline-block text-xs font-mono uppercase tracking-[0.24em] text-[#FFFFFF] mb-3">
+            Why Choose MV Technologies
           </span>
           <h2 className="font-[family-name:var(--font-space)] text-3xl sm:text-5xl font-bold tracking-tight text-white">
             Your Vision. Our Technology.{" "}
-            <span className="text-gradient-vm">Unlimited Possibilities.</span>
+            <span className="text-gradient-MV">Unlimited Possibilities.</span>
           </h2>
         </motion.div>
 
@@ -59,14 +59,14 @@ export function WhyChooseSection() {
                   >
                     {item.number}
                   </span>
-                  <ShieldCheck className="w-5 h-5 text-[#AAB3C5] group-hover:text-[#00C8FF] transition-colors" />
+                  <ShieldCheck className="w-5 h-5 text-[#A1A1AA] group-hover:text-[#FFFFFF] transition-colors" />
                 </div>
 
-                <h3 className="font-[family-name:var(--font-space)] text-lg font-bold text-white group-hover:text-[#00C8FF] transition-colors">
+                <h3 className="font-[family-name:var(--font-space)] text-lg font-bold text-white group-hover:text-[#FFFFFF] transition-colors">
                   {item.title}
                 </h3>
 
-                <p className="mt-2.5 text-sm text-[#AAB3C5] leading-relaxed">
+                <p className="mt-2.5 text-sm text-[#A1A1AA] leading-relaxed">
                   {item.description}
                 </p>
               </div>

@@ -18,21 +18,17 @@ import {
   Workflow,
   ArrowUpRight,
 } from "lucide-react";
-import { SERVICES } from "@/data/vmData";
+import { SERVICES } from "@/data/MVData";
 
 const ICON_MAP: Record<string, React.ReactNode> = {
-  "software-development": <Cpu className="w-6 h-6 text-[#00C8FF]" />,
-  "website-development": <Globe className="w-6 h-6 text-[#146EFF]" />,
-  "web-application-development": <LayoutGrid className="w-6 h-6 text-[#A855F7]" />,
-  "mobile-app-development": <Smartphone className="w-6 h-6 text-[#00C8FF]" />,
-  "ai-development": <Bot className="w-6 h-6 text-[#00C8FF]" />,
-  "java-development": <Coffee className="w-6 h-6 text-[#146EFF]" />,
-  "database-development": <Database className="w-6 h-6 text-[#A855F7]" />,
-  "dotnet-development": <Code2 className="w-6 h-6 text-[#7928CA]" />,
-  "microsoft-bi-development": <BarChart3 className="w-6 h-6 text-[#00C8FF]" />,
-  "salesforce-development": <Workflow className="w-6 h-6 text-[#146EFF]" />,
-  "quality-automation": <CheckSquare className="w-6 h-6 text-[#A855F7]" />,
-  "cloud-devops": <Cloud className="w-6 h-6 text-[#00C8FF]" />,
+  "software-development": <Cpu className="w-6 h-6 text-[#FFFFFF]" />,
+  "website-development": <Globe className="w-6 h-6 text-[#FFFFFF]" />,
+  "mobile-app-development": <Smartphone className="w-6 h-6 text-[#FFFFFF]" />,
+  "ai-development": <Bot className="w-6 h-6 text-[#FFFFFF]" />,
+  "database-development": <Database className="w-6 h-6 text-[#A1A1AA]" />,
+  "dotnet-development": <Code2 className="w-6 h-6 text-[#D4D4D8]" />,
+  "microsoft-bi-development": <BarChart3 className="w-6 h-6 text-[#FFFFFF]" />,
+  "cloud-devops": <Cloud className="w-6 h-6 text-[#FFFFFF]" />,
 };
 
 export function ServicesSection() {
@@ -40,7 +36,7 @@ export function ServicesSection() {
     <section id="services" className="relative py-24 sm:py-32 bg-[#050505] overflow-hidden">
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute bottom-0 left-1/3 w-[560px] h-[560px] rounded-full bg-[#146EFF]/12 blur-[160px]"
+        className="pointer-events-none absolute bottom-0 left-1/3 w-[560px] h-[560px] rounded-full bg-[#FFFFFF]/12 blur-[160px]"
       />
 
       <div className="relative z-10 mx-auto max-w-7xl px-5 sm:px-8 lg:px-10">
@@ -52,21 +48,22 @@ export function ServicesSection() {
           className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-14"
         >
           <div className="max-w-2xl">
-            <span className="inline-block text-xs font-mono uppercase tracking-[0.24em] text-[#00C8FF] mb-3">
+            <span className="inline-block text-xs font-mono uppercase tracking-[0.24em] text-[#FFFFFF] mb-3">
               Complete Services Ecosystem
             </span>
             <h2 className="font-[family-name:var(--font-space)] text-3xl sm:text-5xl font-bold tracking-tight text-white">
               End-to-End Engineering{" "}
-              <span className="text-gradient-vm">Services.</span>
+              <span className="text-gradient-MV">Services.</span>
             </h2>
           </div>
-          <p className="max-w-md text-sm sm:text-base text-[#AAB3C5]">
-            Twelve specialized software, AI, enterprise, BI, QA, and cloud
-            practices—each with a dedicated architecture page.
+          <p className="max-w-md text-sm sm:text-base text-[#A1A1AA]">
+            Eight specialized software, web, mobile, AI, database, .NET,
+            Microsoft BI, and cloud practices—each with a dedicated
+            architecture page.
           </p>
         </motion.div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-5">
           {SERVICES.map((service, idx) => (
             <motion.article
               key={service.slug}
@@ -82,16 +79,16 @@ export function ServicesSection() {
                   <div className="w-12 h-12 rounded-2xl bg-white/[0.04] border border-white/12 flex items-center justify-center group-hover:scale-110 transition-transform duration-300">
                     {ICON_MAP[service.slug]}
                   </div>
-                  <span className="font-mono text-xs text-[#AAB3C5] group-hover:text-[#00C8FF] transition-colors">
+                  <span className="font-mono text-xs text-[#A1A1AA] group-hover:text-[#FFFFFF] transition-colors">
                     {service.code}
                   </span>
                 </div>
 
-                <h3 className="font-[family-name:var(--font-space)] text-xl font-bold text-white group-hover:text-[#00C8FF] transition-colors">
+                <h3 className="font-[family-name:var(--font-space)] text-xl font-bold text-white group-hover:text-[#FFFFFF] transition-colors">
                   {service.title}
                 </h3>
 
-                <p className="mt-2.5 text-sm text-[#AAB3C5] leading-relaxed">
+                <p className="mt-2.5 text-sm text-[#A1A1AA] leading-relaxed">
                   {service.shortDesc}
                 </p>
 
@@ -99,7 +96,7 @@ export function ServicesSection() {
                   {service.technologies.slice(0, 4).map((tech) => (
                     <span
                       key={tech}
-                      className="text-[11px] font-mono px-2.5 py-1 rounded-lg bg-white/[0.04] border border-white/10 text-[#DCE3ED]"
+                      className="text-[11px] font-mono px-2.5 py-1 rounded-lg bg-white/[0.04] border border-white/10 text-[#E4E4E7]"
                     >
                       {tech}
                     </span>
@@ -110,7 +107,7 @@ export function ServicesSection() {
               <div className="mt-6 pt-4 border-t border-white/10">
                 <Link
                   href={`/services/${service.slug}`}
-                  className="inline-flex items-center justify-between w-full text-xs font-mono uppercase tracking-wider text-[#00C8FF] hover:text-white transition-colors"
+                  className="inline-flex items-center justify-between w-full text-xs font-mono uppercase tracking-wider text-[#FFFFFF] hover:text-white transition-colors"
                 >
                   <span>Learn More</span>
                   <ArrowUpRight className="w-4 h-4 transition-transform duration-300 group-hover:translate-x-1 group-hover:-translate-y-1" />

@@ -26,11 +26,11 @@ const jetbrainsMono = JetBrains_Mono({
 
 export const metadata: Metadata = {
   title: {
-    default: "VM Technologies — Building Tomorrow's Technology. Today.",
-    template: "%s | VM Technologies",
+    default: "MV Technologies — Building Tomorrow's Technology. Today.",
+    template: "%s | MV Technologies",
   },
   description:
-    "VM Technologies is a full-service software development and AI technology company delivering custom software, web & mobile apps, Java, .NET, Microsoft BI, Salesforce, QA automation, and cloud solutions.",
+    "MV Technologies is a full-service software development and AI technology company delivering custom software, web & mobile apps, .NET, Microsoft BI, database engineering, and cloud solutions.",
   keywords: [
     "Software Development Company",
     "AI Development Services",
@@ -39,13 +39,20 @@ export const metadata: Metadata = {
     "Custom Software Solutions",
     "Enterprise Software Development",
     "Web Application Development",
-    "AI Automation Solutions",
+    "AI Solutions",
   ],
+  icons: {
+    icon: "/logo/Favicon.png",
+    shortcut: "/logo/Favicon.png",
+    apple: "/logo/Favicon.png",
+  },
+  metadataBase: new URL("https://MVtechnologies.com"),
   openGraph: {
-    title: "VM Technologies — Innovate. Develop. Transform.",
+    title: "MV Technologies — Innovate. Develop. Transform.",
     description:
       "Full-service software engineering, AI development, enterprise platforms, and cloud transformation.",
     type: "website",
+    images: [{ url: "/mv-logo.png", width: 1200, height: 880, alt: "MV Technologies" }],
   },
 };
 
@@ -53,10 +60,11 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "Organization",
-    name: "VM Technologies",
+    name: "MV Technologies",
     description:
       "Full-service software development, AI solutions, web & mobile applications, and cloud engineering company.",
-    url: "https://vmtechnologies.com",
+    url: "https://MVtechnologies.com",
+    logo: "https://MVtechnologies.com/mv-logo.png",
     slogan: "Innovate. Develop. Transform.",
   };
 
@@ -65,7 +73,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       lang="en"
       className={`${spaceGrotesk.variable} ${inter.variable} ${jetbrainsMono.variable} dark antialiased`}
     >
-      <body className="min-h-screen bg-[#050505] text-white selection:bg-[#146EFF]/35 selection:text-white flex flex-col">
+      <body className="min-h-screen bg-[#050505] text-white selection:bg-[#FFFFFF]/35 selection:text-white flex flex-col">
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}

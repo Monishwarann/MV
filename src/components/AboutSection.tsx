@@ -3,7 +3,7 @@
 import React, { useState } from "react";
 import { motion } from "framer-motion";
 import { Compass, Target, Layers, Sparkles } from "lucide-react";
-import { CORE_VALUES } from "@/data/vmData";
+import { CORE_VALUES } from "@/data/MVData";
 
 const TIMELINE_MILESTONES = [
   {
@@ -21,8 +21,8 @@ const TIMELINE_MILESTONES = [
   {
     id: "enterprise",
     label: "03 / Full-Spectrum Delivery",
-    title: "12 specialized practices under one roof.",
-    body: "Whether you need Next.js web platforms, Flutter mobile apps, Java/.NET enterprise backends, Power BI analytics, Salesforce, or Cloud DevOps—our teams deliver end to end.",
+    title: "8 specialized practices under one roof.",
+    body: "Whether you need custom software, modern websites, mobile apps, AI solutions, database systems, .NET enterprise backends, Microsoft BI analytics, or Cloud & DevOps—our teams deliver end to end.",
   },
 ];
 
@@ -30,10 +30,10 @@ export function AboutSection() {
   const [active, setActive] = useState(TIMELINE_MILESTONES[0]);
 
   return (
-    <section id="about" className="relative py-24 sm:py-32 bg-[#080D1B] overflow-hidden">
+    <section id="about" className="relative py-24 sm:py-32 bg-[#0B0B0D] overflow-hidden">
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute top-0 right-1/4 w-[500px] h-[500px] rounded-full bg-[#7928CA]/14 blur-[150px]"
+        className="pointer-events-none absolute top-0 right-1/4 w-[500px] h-[500px] rounded-full bg-[#D4D4D8]/14 blur-[150px]"
       />
 
       <div className="relative z-10 mx-auto max-w-7xl px-5 sm:px-8 lg:px-10">
@@ -44,15 +44,15 @@ export function AboutSection() {
           transition={{ duration: 0.7 }}
           className="max-w-3xl"
         >
-          <span className="inline-block text-xs font-mono uppercase tracking-[0.24em] text-[#00C8FF] mb-3">
-            About VM Technologies
+          <span className="inline-block text-xs font-mono uppercase tracking-[0.24em] text-[#FFFFFF] mb-3">
+            About MV Technologies
           </span>
           <h2 className="font-[family-name:var(--font-space)] text-3xl sm:text-5xl font-bold tracking-tight text-white">
             Turning Vision Into{" "}
-            <span className="text-gradient-vm">Digital Reality.</span>
+            <span className="text-gradient-MV">Digital Reality.</span>
           </h2>
-          <p className="mt-6 text-base sm:text-lg text-[#AAB3C5] leading-relaxed">
-            VM Technologies combines engineering expertise, modern software
+          <p className="mt-6 text-base sm:text-lg text-[#A1A1AA] leading-relaxed">
+            MV Technologies combines engineering expertise, modern software
             architecture, and intelligent technologies to build digital
             solutions that solve real-world business challenges. From enterprise
             software and mobile applications to AI-powered systems, we help
@@ -70,7 +70,7 @@ export function AboutSection() {
             className="lg:col-span-7 glass-panel rounded-3xl p-6 sm:p-9 flex flex-col justify-between border border-white/10"
           >
             <div>
-              <div className="flex items-center gap-2 text-xs font-mono uppercase tracking-widest text-[#00C8FF] mb-6">
+              <div className="flex items-center gap-2 text-xs font-mono uppercase tracking-widest text-[#FFFFFF] mb-6">
                 <Sparkles className="w-4 h-4" />
                 <span>Interactive Engineering Philosophy</span>
               </div>
@@ -83,11 +83,10 @@ export function AboutSection() {
                       key={item.id}
                       type="button"
                       onClick={() => setActive(item)}
-                      className={`rounded-xl px-4 py-2 text-xs font-mono tracking-wider transition-all ${
-                        selected
-                          ? "bg-gradient-to-r from-[#146EFF]/35 to-[#7928CA]/35 text-white border border-[#00C8FF]/50 shadow-[0_0_20px_-5px_rgba(0,200,255,0.4)]"
-                          : "bg-white/[0.03] text-[#AAB3C5] border border-white/10 hover:text-white"
-                      }`}
+                      className={`rounded-xl px-4 py-2 text-xs font-mono tracking-wider transition-all ${selected
+                        ? "bg-gradient-to-r from-[#FFFFFF]/35 to-[#D4D4D8]/35 text-white border border-[#FFFFFF]/50 shadow-[0_0_20px_-5px_rgba(255,255,255,0.4)]"
+                        : "bg-white/[0.03] text-[#A1A1AA] border border-white/10 hover:text-white"
+                        }`}
                     >
                       {item.label}
                     </button>
@@ -105,7 +104,7 @@ export function AboutSection() {
                 <h3 className="font-[family-name:var(--font-space)] text-2xl sm:text-3xl font-semibold text-white leading-snug">
                   {active.title}
                 </h3>
-                <p className="mt-4 text-[#AAB3C5] leading-relaxed text-sm sm:text-base">
+                <p className="mt-4 text-[#A1A1AA] leading-relaxed text-sm sm:text-base">
                   {active.body}
                 </p>
               </motion.div>
@@ -114,26 +113,26 @@ export function AboutSection() {
             {/* Verified Capability Scope Counters (zero fabricated client numbers) */}
             <div className="mt-8 pt-6 border-t border-white/10 grid grid-cols-3 gap-4">
               <div>
-                <p className="font-[family-name:var(--font-space)] text-2xl sm:text-3xl font-bold text-[#00C8FF]">
-                  12
+                <p className="font-[family-name:var(--font-space)] text-2xl sm:text-3xl font-bold text-[#FFFFFF]">
+                  08
                 </p>
-                <p className="text-xs font-mono uppercase tracking-wider text-[#AAB3C5] mt-1">
+                <p className="text-xs font-mono uppercase tracking-wider text-[#A1A1AA] mt-1">
                   Service Practices
                 </p>
               </div>
               <div>
-                <p className="font-[family-name:var(--font-space)] text-2xl sm:text-3xl font-bold text-[#A855F7]">
+                <p className="font-[family-name:var(--font-space)] text-2xl sm:text-3xl font-bold text-[#A1A1AA]">
                   10
                 </p>
-                <p className="text-xs font-mono uppercase tracking-wider text-[#AAB3C5] mt-1">
+                <p className="text-xs font-mono uppercase tracking-wider text-[#A1A1AA] mt-1">
                   Industries Served
                 </p>
               </div>
               <div>
-                <p className="font-[family-name:var(--font-space)] text-2xl sm:text-3xl font-bold text-[#DCE3ED]">
+                <p className="font-[family-name:var(--font-space)] text-2xl sm:text-3xl font-bold text-[#E4E4E7]">
                   07
                 </p>
-                <p className="text-xs font-mono uppercase tracking-wider text-[#AAB3C5] mt-1">
+                <p className="text-xs font-mono uppercase tracking-wider text-[#A1A1AA] mt-1">
                   Delivery Stages
                 </p>
               </div>
@@ -147,12 +146,12 @@ export function AboutSection() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, amount: 0.2 }}
               transition={{ duration: 0.7, delay: 0.15 }}
-              className="flex-1 glass-panel glass-panel-hover rounded-3xl p-6 sm:p-8 border border-[#146EFF]/25 relative overflow-hidden"
+              className="flex-1 glass-panel glass-panel-hover rounded-3xl p-6 sm:p-8 border border-[#FFFFFF]/25 relative overflow-hidden"
             >
-              <div className="w-11 h-11 rounded-2xl bg-[#146EFF]/15 border border-[#00C8FF]/30 flex items-center justify-center mb-5">
-                <Target className="w-5 h-5 text-[#00C8FF]" />
+              <div className="w-11 h-11 rounded-2xl bg-[#FFFFFF]/15 border border-[#FFFFFF]/30 flex items-center justify-center mb-5">
+                <Target className="w-5 h-5 text-[#FFFFFF]" />
               </div>
-              <span className="text-xs font-mono uppercase tracking-[0.2em] text-[#00C8FF]">
+              <span className="text-xs font-mono uppercase tracking-[0.2em] text-[#FFFFFF]">
                 Mission
               </span>
               <p className="mt-3 font-[family-name:var(--font-space)] text-xl sm:text-2xl font-semibold text-white leading-snug">
@@ -166,12 +165,12 @@ export function AboutSection() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, amount: 0.2 }}
               transition={{ duration: 0.7, delay: 0.25 }}
-              className="flex-1 glass-panel glass-panel-hover rounded-3xl p-6 sm:p-8 border border-[#7928CA]/30 relative overflow-hidden"
+              className="flex-1 glass-panel glass-panel-hover rounded-3xl p-6 sm:p-8 border border-[#D4D4D8]/30 relative overflow-hidden"
             >
-              <div className="w-11 h-11 rounded-2xl bg-[#7928CA]/20 border border-[#A855F7]/35 flex items-center justify-center mb-5">
-                <Compass className="w-5 h-5 text-[#A855F7]" />
+              <div className="w-11 h-11 rounded-2xl bg-[#D4D4D8]/20 border border-[#A1A1AA]/35 flex items-center justify-center mb-5">
+                <Compass className="w-5 h-5 text-[#A1A1AA]" />
               </div>
-              <span className="text-xs font-mono uppercase tracking-[0.2em] text-[#A855F7]">
+              <span className="text-xs font-mono uppercase tracking-[0.2em] text-[#A1A1AA]">
                 Vision
               </span>
               <p className="mt-3 font-[family-name:var(--font-space)] text-xl sm:text-2xl font-semibold text-white leading-snug">
@@ -191,15 +190,15 @@ export function AboutSection() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, amount: 0.2 }}
               transition={{ duration: 0.5, delay: idx * 0.06 }}
-              className="rounded-2xl bg-[#050505]/60 border border-white/10 p-5 hover:border-[#00C8FF]/40 transition-colors"
+              className="rounded-2xl bg-[#050505]/60 border border-white/10 p-5 hover:border-[#FFFFFF]/40 transition-colors"
             >
               <div className="flex items-center gap-2.5 mb-2">
-                <Layers className="w-4 h-4 text-[#00C8FF] shrink-0" />
+                <Layers className="w-4 h-4 text-[#FFFFFF] shrink-0" />
                 <h3 className="font-[family-name:var(--font-space)] text-base font-semibold text-white">
                   {val.title}
                 </h3>
               </div>
-              <p className="text-sm text-[#AAB3C5] leading-relaxed">
+              <p className="text-sm text-[#A1A1AA] leading-relaxed">
                 {val.description}
               </p>
             </motion.div>
